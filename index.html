@@ -56,10 +56,11 @@
         <svg class="doodle doodle--hero" viewBox="0 0 120 90" aria-hidden="true"><path d="M10 10c40 0 70 10 80 30s-10 35-30 25 0-40 40-45" /><path d="M95 14l7 6-8 5" /></svg>
       </div>
 
-      <div class="hero__photo reveal">
-        <!-- ЗАМЕНИТЬ: удалить div.photo__empty и вставить <img src="images/hero.jpg" alt="Анастасия Мешкурова"> -->
-        <div class="photo photo--cutout photo--tall">
-          <div class="photo__empty"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg><span>ваше фото</span></div>
+      <div class="hero__photo hero__photo--temp reveal">
+        <!-- ВРЕМЕННО: маленький квадратный портрет. Когда будет вертикальное фото —
+             положить его в images/hero.jpg, заменить src, photo--square → photo--tall и убрать hero__photo--temp -->
+        <div class="photo photo--cutout photo--square">
+          <img src="images/anastasia-avatar.jpg" alt="Анастасия Мешкурова" width="176" height="176">
         </div>
       </div>
     </div>
