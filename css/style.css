@@ -2,8 +2,8 @@
    Цвета и базовые настройки — меняются здесь
    ========================================================= */
 :root {
-  --red: #8a1016;
-  --red-dark: #6b0b10;
+  --red: #c8396f;
+  --red-dark: #a32a59;
   --beige: #cbc3b6;
   --paper: #efebe4;
   --paper-line: #b9c7d8;
@@ -134,7 +134,7 @@ p { margin: 0 0 .8em; }
 .btn--outline { border: 1.5px solid currentColor; color: var(--white); }
 .btn--outline:hover { background: var(--white); color: var(--red); }
 
-.btn--filled { background: var(--red); color: var(--white); box-shadow: 0 6px 14px rgba(138, 16, 22, .3); }
+.btn--filled { background: var(--red); color: var(--white); box-shadow: 0 6px 14px rgba(200, 57, 111, .3); }
 .btn--filled:hover { background: var(--red-dark); }
 
 .btn--light { background: var(--white); color: var(--red); }
@@ -147,7 +147,7 @@ p { margin: 0 0 .8em; }
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(107, 11, 16, .96);
+  background: rgba(163, 42, 89, .96);
   color: var(--white);
   backdrop-filter: blur(6px);
   box-shadow: 0 2px 10px rgba(0,0,0,.25);
@@ -293,7 +293,7 @@ p { margin: 0 0 .8em; }
 .notebook {
   position: relative;
   background:
-    linear-gradient(90deg, transparent 38px, rgba(196, 50, 50, .45) 38px, rgba(196, 50, 50, .45) 40px, transparent 40px),
+    linear-gradient(90deg, transparent 38px, rgba(200, 57, 111, .45) 38px, rgba(200, 57, 111, .45) 40px, transparent 40px),
     repeating-linear-gradient(to bottom, transparent 0 27px, var(--paper-line) 27px 28px),
     #f6f1e4;
   padding: 120px 22px 30px 54px;
@@ -388,7 +388,7 @@ p { margin: 0 0 .8em; }
 .step {
   position: relative;
   background: #f8f5ee;
-  border: 1.5px dashed rgba(138, 16, 22, .45);
+  border: 1.5px dashed rgba(200, 57, 111, .45);
   padding: 20px 20px 16px 76px;
 }
 .step__num { position: absolute; left: 18px; top: 14px; font-family: var(--f-head); font-weight: 700; font-size: 36px; color: var(--red); }
