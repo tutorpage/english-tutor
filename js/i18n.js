@@ -54,9 +54,9 @@ const I18N_UK = {
   // Формати занять і ціни
   'prices.title': 'Формати занять',
   'where.online.h': 'Онлайн',
-  'where.online.p': '— з будь-якого міста',
-  'where.offline.h': 'Очно',
-  'where.addr': '— м.&nbsp;Одеса, вул.&nbsp;Михайла Грушевського,&nbsp;30г, 4&nbsp;будинок, 4&nbsp;парадна, 1&nbsp;поверх, офіс&nbsp;329',
+  'where.online.p': 'Заняття з будь-якого міста — потрібні лише інтернет і камера',
+  'where.offline.h': 'Очно в Одесі',
+  'where.addr': 'м.&nbsp;Одеса, вул.&nbsp;Михайла Грушевського,&nbsp;30г, 4&nbsp;будинок, 4&nbsp;парадна, 1&nbsp;поверх, офіс&nbsp;329',
   'price.adults': 'Дорослі · 60 хв',
   'price.kids': 'Діти · 45 хв',
   'price.subTitle': 'Абонемент',

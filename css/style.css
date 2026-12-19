@@ -742,3 +742,23 @@ p { margin: 0 0 .8em; }
   .notebook__page { transition: none; }
   .notebook__flip--next { animation: none; }
 }
+
+/* Онлайн / очно — две заметные карточки-записки */
+.where { gap: 18px 26px; margin-top: 22px; align-items: stretch; }
+.where__item {
+  flex: 1 1 280px; max-width: 440px;
+  gap: 14px; align-items: center;
+  padding: 14px 20px 14px 14px;
+  background: #fbf8f1 var(--noise);
+  border: 1.5px dashed rgba(200, 57, 111, .55);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, .1);
+  text-align: left; font-size: 14px; line-height: 1.45; color: var(--ink-soft);
+  transform: rotate(-1deg);
+}
+.where__item + .where__item { transform: rotate(1deg); }
+.where__item svg {
+  width: 46px; height: 46px; margin: 0; padding: 11px;
+  border-radius: 50%; background: var(--red); stroke: var(--white); stroke-width: 1.8;
+}
+.where__item > span { display: block; }
+.where__item b { display: block; margin-bottom: 2px; font-size: 20px; letter-spacing: .04em; }
