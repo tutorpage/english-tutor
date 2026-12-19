@@ -112,7 +112,7 @@ p { margin: 0 0 .8em; }
 .scribble--desk { display: none; }
 
 .doodle { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-dasharray: 4 4; stroke-linecap: round; opacity: .75; }
-.doodle path:last-child { stroke-dasharray: none; }
+.doodle path:last-child { stroke-dasharray: none; stroke-linejoin: round; }
 
 /* =========================================================
    Кнопки
