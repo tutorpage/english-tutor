@@ -810,3 +810,11 @@ p { margin: 0 0 .8em; }
 }
 /* Справа от тетради теперь только фото */
 .stats__photo { margin: 0 auto; }
+
+/* Главная кнопка на первом экране — тёмная и крупная, чтобы не сливалась с белым текстом */
+.hero__cta .btn {
+  background: var(--ink); color: var(--white); border-color: var(--ink);
+  padding: 18px 46px; font-size: 17px; font-weight: 700; letter-spacing: .03em;
+  box-shadow: 6px 6px 0 var(--white), 0 12px 26px rgba(0, 0, 0, .28);
+}
+.hero__cta .btn:hover { background: var(--white); color: var(--red); border-color: var(--white); box-shadow: 6px 6px 0 var(--ink), 0 14px 28px rgba(0, 0, 0, .3); }
