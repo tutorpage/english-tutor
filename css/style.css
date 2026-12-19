@@ -677,10 +677,12 @@ p { margin: 0 0 .8em; }
 
 /* Плавное покачивание рукописных слов на фоне */
 @keyframes scribble-float {
-  0%, 100% { translate: 0 0; }
-  50%      { translate: 0 -12px; }
+  0%, 100% { translate: 0 0; rotate: 0deg; }
+  25%      { translate: var(--dx, 6px) calc(var(--dy, -12px) * .4); rotate: var(--wob, 3deg); }
+  50%      { translate: calc(var(--dx, 6px) * -.5) var(--dy, -12px); rotate: calc(var(--wob, 3deg) * -.6); }
+  75%      { translate: calc(var(--dx, 6px) * -1) calc(var(--dy, -12px) * .3); rotate: calc(var(--wob, 3deg) * .5); }
 }
-.scribble { animation: scribble-float var(--fd, 6s) ease-in-out var(--fdel, 0s) infinite; }
+.scribble { font-size: calc(clamp(20px, 2.4vw, 28px) * var(--sz, 1)); animation: scribble-float var(--fd, 8s) ease-in-out var(--fdel, 0s) infinite; }
 @media (prefers-reduced-motion: reduce) {
   .scribble { animation: none; }
 }
