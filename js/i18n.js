@@ -125,10 +125,9 @@ const I18N_UK = {
     try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) { /* без сохранения */ }
   }));
 
-  // Начальный язык: ?lang= в ссылке → сохранённый выбор → язык браузера → русский
+  // Начальный язык: ?lang= в ссылке → выбор, сохранённый посетителем → украинский
   const fromUrl = new URLSearchParams(location.search).get('lang');
-  const browserUk = (navigator.languages || [navigator.language || ''])
-    .some((l) => /^uk\b/i.test(l));
-  const initial = (fromUrl && dict[fromUrl] ? fromUrl : null) || saved() || (browserUk ? 'uk' : 'ru');
-  if (initial !== 'ru') apply(initial);
+  const savedLang = saved();
+  const initial = (fromUrl && dict[fromUrl] ? fromUrl : null) || (savedLang && dict[savedLang] ? savedLang : null) || 'uk';
+  apply(initial);
 })();
