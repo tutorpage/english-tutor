@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Анастасия Мешкурова — репетитор английского языка</title>
-  <meta name="description" content="Онлайн-уроки английского языка: индивидуальные и парные занятия, подготовка к экзаменам, разговорная практика.">
+  <meta name="description" content="Английский язык с профессиональным преподавателем: индивидуальные, парные занятия и мини-группы для детей и взрослых. Более 8 лет опыта.">
   <meta name="theme-color" content="#c8396f">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,6 +17,7 @@
 
 <!--
   ТЕКСТЫ: русский текст — прямо здесь, украинский — в js/i18n.js под тем же ключом data-i18n.
+  Язык по умолчанию — украинский (см. js/i18n.js).
 -->
 
 <!-- ============ ШАПКА / НАВИГАЦИЯ ============ -->
@@ -25,9 +26,9 @@
     <a href="#top" class="topbar__logo" data-i18n="logo">Анастасия Мешкурова</a>
     <nav class="topbar__nav" aria-label="Разделы сайта" data-i18n-aria="nav.aria">
       <a href="#about" data-i18n="nav.about">Обо мне</a>
-      <a href="#lessons" data-i18n="nav.lessons">Как проходят уроки</a>
+      <a href="#lessons" data-i18n="nav.lessons">Подход</a>
       <a href="#prices" data-i18n="nav.prices">Цены</a>
-      <a href="#start" data-i18n="nav.start">Как начать</a>
+      <a href="#rules" data-i18n="nav.rules">Абонемент и правила</a>
       <a href="#reviews" data-i18n="nav.reviews">Отзывы</a>
       <a href="#faq" data-i18n="nav.faq">Вопросы</a>
       <a href="#contacts" data-i18n="nav.contacts">Контакты</a>
@@ -51,7 +52,7 @@
     <div class="container hero__grid">
       <div class="hero__text reveal">
         <h1 class="hero__title" data-i18n="hero.title">Анастасия<br>Мешкурова</h1>
-        <p class="hero__subtitle" data-i18n="hero.subtitle">я — сертифицированный преподаватель<br>английского языка</p>
+        <p class="hero__subtitle" data-i18n="hero.subtitle">Английский язык<br>с профессиональным преподавателем</p>
         <a href="#contacts" class="btn btn--outline" data-i18n="cta.lesson">записаться на урок</a>
         <svg class="doodle doodle--hero" viewBox="0 0 120 90" aria-hidden="true"><path d="M10 10c40 0 70 10 80 30s-10 35-30 25 0-40 40-45" /><path d="M95 14l7 6-8 5" /></svg>
       </div>
@@ -69,7 +70,7 @@
   <!-- ============ 2. ОФФЕР (рваная бумага) ============ -->
   <section class="section section--paper torn-top torn-bottom offer">
     <div class="container">
-      <p class="offer__text reveal" data-i18n="offer">Хотите заговорить на английском уверенно и без страха? Обратитесь ко мне — опытному репетитору английского языка с многолетним опытом обучения.</p>
+      <p class="offer__text reveal" data-i18n="offer">Помогаю детям, подросткам и взрослым осваивать английский язык, развивать коммуникативные навыки и уверенно использовать его в повседневной жизни.</p>
     </div>
   </section>
 
@@ -86,26 +87,30 @@
         </div>
         <h2 class="hand-title" data-i18n="about.title">Обо мне</h2>
         <div class="notebook__text">
-          <p data-i18n="about.p1">Меня зовут Анастасия. Преподаю английский язык с 20XX года, имею высшее лингвистическое и педагогическое образование.</p>
-          <p data-i18n="about.p2">Обучаю английскому взрослых и детей с нуля и до продвинутого уровня.</p>
-          <p data-i18n="about.p3">Проходила стажировку в <u>Великобритании</u>. Сертификат: CELTA / IELTS 8.0 (заглушка).</p>
+          <p data-i18n="about.p1">Здравствуйте! Я — преподаватель английского языка с более чем 8-летним опытом преподавания.</p>
+          <h3 class="notebook__sub" data-i18n="about.edu">Образование</h3>
+          <ul class="notebook__list">
+            <li data-i18n="about.edu1">Бакалавр по специальности «Германские языки и литературы (включая перевод)», первый язык — английский.</li>
+            <li data-i18n="about.edu2">Магистр по специальности «Германские языки и литературы».</li>
+            <li data-i18n="about.edu3">Аспирантка Одесского национального университета имени И.&nbsp;И.&nbsp;Мечникова, специальность — германские языки.</li>
+          </ul>
         </div>
         <div class="polaroid polaroid--small notebook__pic" style="--rot:4deg">
-          <div class="photo photo--wide"><div class="photo__empty"><span data-i18n="ph.city">фото города / сертификата</span></div></div>
+          <div class="photo photo--wide"><div class="photo__empty"><span data-i18n="ph.city">фото диплома / сертификата</span></div></div>
         </div>
       </article>
 
       <div class="stats">
         <div class="stat reveal" style="--shift:0">
-          <span class="stat__num">500+</span><span class="stat__label" data-i18n="stat.lessons">занятий</span>
+          <span class="stat__num">8+</span><span class="stat__label" data-i18n="stat.years">лет опыта</span>
         </div>
         <svg class="doodle doodle--stat" viewBox="0 0 80 40" aria-hidden="true"><path d="M5 5c10 25 40 30 65 25" /><path d="M64 24l7 6-9 3" /></svg>
         <div class="stat reveal" style="--shift:1">
-          <span class="stat__num">120+</span><span class="stat__label" data-i18n="stat.students">учеников</span>
+          <span class="stat__num">3</span><span class="stat__label" data-i18n="stat.formats">формата<br>занятий</span>
         </div>
         <svg class="doodle doodle--stat" viewBox="0 0 80 40" aria-hidden="true"><path d="M5 5c10 25 40 30 65 25" /><path d="M64 24l7 6-9 3" /></svg>
         <div class="stat reveal" style="--shift:2">
-          <span class="stat__num">170+</span><span class="stat__label" data-i18n="stat.homework">домашних<br>заданий</span>
+          <span class="stat__num">8</span><span class="stat__label" data-i18n="stat.sub">занятий<br>в абонементе</span>
         </div>
         <div class="stats__photo reveal">
           <div class="photo photo--cutout photo--square"><div class="photo__empty"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg><span>ваше фото</span></div></div>
@@ -115,19 +120,21 @@
     </div>
   </section>
 
-  <!-- ============ 4. КАК ПРОХОДЯТ ЗАНЯТИЯ ============ -->
+  <!-- ============ 4. ОПЫТ И ПОДХОД ============ -->
   <section class="section section--red torn-top lessons" id="lessons">
     <span class="scribble" style="top:6%;left:10%;--rot:-10deg" aria-hidden="true">English</span>
     <span class="scribble scribble--desk" style="top:10%;right:6%;--rot:12deg" aria-hidden="true">I love English</span>
 
     <div class="container lessons__grid">
       <div class="lessons__text reveal">
-        <h2 class="title title--light" data-i18n="lessons.title">Как проходят наши занятия</h2>
-        <p data-i18n="lessons.text">Занятия проходят онлайн на интерактивной доске Miro. Для созвонов я использую Zoom, Discord, Skype, Telegram — выберем то, что удобно вам.</p>
+        <h2 class="title title--light" data-i18n="approach.title">Опыт и профессиональный подход</h2>
+        <p data-i18n="approach.text">В своей работе я сочетаю современный коммуникативный подход, системное изучение грамматики и практическое использование языка. Для меня важно не просто научить ученика выполнять упражнения, а помочь ему понимать английский и свободно выражать собственные мысли.</p>
         <ul class="ticks">
-          <li data-i18n="lessons.t1">Разговорная практика с первого урока</li>
-          <li data-i18n="lessons.t2">Материалы и домашние задания — в одном месте</li>
-          <li data-i18n="lessons.t3">Программа под ваши цели и уровень</li>
+          <li data-i18n="approach.t1">Более 8 лет опыта преподавания английского языка.</li>
+          <li data-i18n="approach.t2">Опыт работы с детьми, подростками и взрослыми.</li>
+          <li data-i18n="approach.t3">Коммуникативная методика обучения.</li>
+          <li data-i18n="approach.t4">Индивидуальный подход к целям, потребностям и уровню каждого ученика.</li>
+          <li data-i18n="approach.t5">Сочетание теории с практикой: speaking, listening, reading и writing.</li>
         </ul>
         <a href="#contacts" class="btn btn--outline" data-i18n="cta.lesson">записаться на урок</a>
       </div>
@@ -165,9 +172,9 @@
     </div>
   </section>
 
-  <!-- ============ 6. ЗАНЯТИЯ И ЦЕНЫ ============ -->
+  <!-- ============ 6. ФОРМАТЫ ЗАНЯТИЙ И ЦЕНЫ ============ -->
   <section class="section section--paper torn-top torn-bottom band" id="prices">
-    <h2 class="title band__title reveal" data-i18n="prices.title">Занятия</h2>
+    <h2 class="title band__title reveal" data-i18n="prices.title">Форматы занятий</h2>
   </section>
 
   <section class="section section--beige prices">
@@ -176,45 +183,72 @@
 
     <div class="container">
       <div class="prices__grid">
+
         <article class="price reveal">
-          <div class="polaroid tape" style="--rot:-2deg">
+          <div class="polaroid tape" style="--rot:-1.2deg">
             <div class="polaroid__screen">
-              <h3 data-i18n="price.individual">Индивидуальное занятие</h3>
-              <span class="polaroid__meta" data-i18n="price.adults">( для взрослых )</span>
+              <h3 data-i18n="p1.title">Индивидуальные занятия</h3>
+              <span class="polaroid__meta" data-i18n="p1.meta">( 1 ученик )</span>
             </div>
-            <p class="polaroid__price">600 грн</p>
+            <div class="price__body">
+              <p class="price__desc" data-i18n="p1.desc">Обучение по персональной программе с учётом уровня, целей и темпа ученика.</p>
+              <ul class="price__list">
+                <li data-i18n="p1.f1">Максимум внимания преподавателя.</li>
+                <li data-i18n="p1.f2">Индивидуальный подбор материалов.</li>
+                <li data-i18n="p1.f3">Гибкость в выборе тем и интенсивности.</li>
+              </ul>
+              <dl class="price__rows">
+                <div><dt data-i18n="price.adults">Взрослые · 60 мин</dt><dd>600 грн</dd></div>
+                <div><dt data-i18n="price.kids">Дети · 45 мин</dt><dd>450 грн</dd></div>
+              </dl>
+            </div>
           </div>
         </article>
 
         <article class="price reveal">
-          <div class="polaroid tape" style="--rot:2deg">
+          <div class="polaroid tape" style="--rot:1deg">
             <div class="polaroid__screen">
-              <h3 data-i18n="price.individual">Индивидуальное занятие</h3>
-              <span class="polaroid__meta" data-i18n="price.kids">( для детей )</span>
+              <h3 data-i18n="p2.title">Парные занятия</h3>
+              <span class="polaroid__meta" data-i18n="p2.meta">( 2 ученика )</span>
             </div>
-            <p class="polaroid__price">450 грн</p>
+            <div class="price__body">
+              <p class="price__desc" data-i18n="p2.desc">Обучение в небольшой группе из двух учеников, где каждый может активно участвовать в учебном процессе.</p>
+              <ul class="price__list">
+                <li data-i18n="p2.f1">Больше практики живого общения.</li>
+                <li data-i18n="p2.f2">Диалоги и совместные задания.</li>
+                <li data-i18n="p2.f3">Возможность учиться вместе с другом.</li>
+              </ul>
+              <dl class="price__rows">
+                <div><dt data-i18n="price.adults">Взрослые · 60 мин</dt><dd>350 грн</dd></div>
+                <div><dt data-i18n="price.kids">Дети · 45 мин</dt><dd>275 грн</dd></div>
+              </dl>
+              <p class="price__note" data-i18n="price.perPerson">цена за одного ученика</p>
+            </div>
           </div>
         </article>
 
         <article class="price reveal">
-          <div class="polaroid tape" style="--rot:-1.5deg">
+          <div class="polaroid tape" style="--rot:-0.8deg">
             <div class="polaroid__screen">
-              <h3 data-i18n="price.group">Групповое занятие</h3>
-              <span class="polaroid__meta" data-i18n="price.groupMeta">( от 2 человек, цена за одного )</span>
+              <h3 data-i18n="p3.title">Занятия в мини-группах</h3>
+              <span class="polaroid__meta" data-i18n="p3.meta">( до 5 учеников )</span>
             </div>
-            <p class="polaroid__price">250 грн</p>
+            <div class="price__body">
+              <p class="price__desc" data-i18n="p3.desc">Обучение в небольших группах до 5 учеников.</p>
+              <ul class="price__list">
+                <li data-i18n="p3.f1">Коммуникация и командная работа.</li>
+                <li data-i18n="p3.f2">Интерактивные задания.</li>
+                <li data-i18n="p3.f3">Обучение в дружеской атмосфере.</li>
+              </ul>
+              <dl class="price__rows">
+                <div><dt data-i18n="price.adults">Взрослые · 60 мин</dt><dd>250 грн</dd></div>
+                <div><dt data-i18n="price.kids">Дети · 45 мин</dt><dd>200 грн</dd></div>
+              </dl>
+              <p class="price__note" data-i18n="price.perPerson">цена за одного ученика</p>
+            </div>
           </div>
         </article>
 
-        <article class="price reveal">
-          <div class="polaroid tape" style="--rot:2.5deg">
-            <div class="polaroid__screen">
-              <h3 data-i18n="price.consult">Консультация</h3>
-              <span class="polaroid__meta" data-i18n="price.30">( 30 минут )</span>
-            </div>
-            <p class="polaroid__price" data-i18n="price.free">Бесплатно</p>
-          </div>
-        </article>
       </div>
 
       <div class="center">
@@ -224,7 +258,80 @@
     </div>
   </section>
 
-  <!-- ============ 7. КАК НАЧАТЬ ============ -->
+  <!-- ============ 7. АБОНЕМЕНТ И ПРАВИЛА ============ -->
+  <section class="section section--beige rules" id="rules">
+    <div class="container">
+      <h2 class="title reveal" data-i18n="rules.title">Абонементная система и правила обучения</h2>
+
+      <div class="rules__top">
+        <div class="card sub-card reveal">
+          <div class="sub-card__head">
+            <span class="sub-card__num">8</span>
+            <span class="sub-card__label" data-i18n="stat.sub">занятий<br>в абонементе</span>
+          </div>
+          <p data-i18n="sub.intro">Занятия проводятся по абонементной системе — это помогает обеспечить регулярность обучения и стабильные результаты.</p>
+          <ul class="dot-list">
+            <li data-i18n="sub.l1">Абонемент включает 8 занятий.</li>
+            <li data-i18n="sub.l2">Рекомендуемая частота — 2 занятия в неделю.</li>
+            <li data-i18n="sub.l3">Оплата производится до начала первого занятия по абонементу.</li>
+            <li data-i18n="sub.l4">Стоимость зависит от выбранного формата обучения.</li>
+            <li data-i18n="sub.l5">После завершения абонемента оплачивается следующий.</li>
+          </ul>
+        </div>
+
+        <div class="card reveal">
+          <h3 class="card__title" data-i18n="pay.title">Оплата и возврат средств</h3>
+          <ul class="dot-list">
+            <li data-i18n="pay.l1">Оплата производится за абонемент заранее.</li>
+            <li data-i18n="pay.l2">Средства за приобретённый абонемент не возвращаются.</li>
+            <li data-i18n="pay.l3">При необходимости абонемент можно заморозить один раз на срок до 14 календарных дней по предварительному согласованию с преподавателем.</li>
+            <li data-i18n="pay.l4">Неиспользованные занятия сохраняются и переносятся на период после возобновления обучения.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="rules__subtitle reveal" data-i18n="rules.visit">Правила посещения занятий</h3>
+      <ol class="rules__list">
+        <li class="card rule reveal">
+          <span class="rule__num">1</span>
+          <h4 data-i18n="r1.h">Отмена и перенос занятий</h4>
+          <p data-i18n="r1.p1">Об отмене или переносе занятия необходимо сообщить не позднее чем за 8 часов до его начала.</p>
+          <p data-i18n="r1.p2">Если об отсутствии сообщено менее чем за 8 часов или ученик не пришёл на занятие, оно засчитывается как проведённое.</p>
+        </li>
+        <li class="card rule reveal">
+          <span class="rule__num">2</span>
+          <h4 data-i18n="r2.h">Болезнь ученика</h4>
+          <p data-i18n="r2.p1">В случае болезни ученика занятие можно перенести, предварительно сообщив преподавателю.</p>
+        </li>
+        <li class="card rule reveal">
+          <span class="rule__num">3</span>
+          <h4 data-i18n="r3.h">Отмена занятий преподавателем</h4>
+          <p data-i18n="r3.p1">Если занятие отменяется со стороны преподавателя, оно переносится на другую согласованную дату и не списывается с абонемента.</p>
+        </li>
+        <li class="card rule reveal">
+          <span class="rule__num">4</span>
+          <h4 data-i18n="r4.h">Особенности парных занятий</h4>
+          <p data-i18n="r4.p1">Если один из двух учеников не может присутствовать, занятие проводится по расписанию для присутствующего ученика. Стоимость занятия остаётся неизменной. Индивидуальная отработка пропущенного занятия не предусмотрена.</p>
+          <p data-i18n="r4.p2">Если оба ученика сообщают об отмене занятия не менее чем за 8 часов, оно переносится по общим правилам.</p>
+        </li>
+      </ol>
+
+      <div class="rules__notes">
+        <div class="card reveal">
+          <h3 class="card__title" data-i18n="note1.h">Своевременность</h3>
+          <p data-i18n="note1.p">Прошу соблюдать согласованное расписание и вовремя подключаться к онлайн-занятиям.</p>
+        </div>
+        <div class="card reveal">
+          <h3 class="card__title" data-i18n="note2.h">Учебный процесс</h3>
+          <p data-i18n="note2.p">Для достижения наилучших результатов важно регулярно посещать занятия, выполнять домашние задания и активно участвовать в учебном процессе.</p>
+        </div>
+      </div>
+
+      <p class="rules__thanks reveal" data-i18n="rules.thanks">Спасибо за доверие, ответственность и приятное сотрудничество! 💛</p>
+    </div>
+  </section>
+
+  <!-- ============ 8. КАК НАЧАТЬ ============ -->
   <section class="section section--paper torn-top torn-bottom start" id="start">
     <div class="container">
       <h2 class="title reveal" data-i18n="start.title">Как начать заниматься</h2>
@@ -236,25 +343,24 @@
         </li>
         <li class="step reveal">
           <span class="step__num">02</span>
-          <h3 data-i18n="step2.h">Бесплатная консультация</h3>
-          <p data-i18n="step2.p">30 минут: определим ваш уровень, обсудим цели и формат.</p>
+          <h3 data-i18n="step2.h">Знакомство</h3>
+          <p data-i18n="step2.p">Определим ваш уровень и цели, подберём формат занятий.</p>
         </li>
         <li class="step reveal">
           <span class="step__num">03</span>
           <h3 data-i18n="step3.h">План и расписание</h3>
-          <p data-i18n="step3.p">Составлю программу и подберём удобное время занятий.</p>
+          <p data-i18n="step3.p">Составлю программу, и мы подберём удобное время занятий.</p>
         </li>
         <li class="step reveal">
           <span class="step__num">04</span>
           <h3 data-i18n="step4.h">Начинаем!</h3>
-          <p data-i18n="step4.p">Первый урок, доступ к материалам и первое домашнее задание.</p>
+          <p data-i18n="step4.p">Оплата абонемента и первое занятие.</p>
         </li>
       </ol>
-      <p class="start__note reveal" data-i18n="start.note">Я помогу вам освоить грамматику, попрактиковать разговорный язык и подготовиться к экзаменам. Уроки проходят онлайн, поэтому вы сможете заниматься удобно из дома или офиса.</p>
     </div>
   </section>
 
-  <!-- ============ 8. ЧАСТЫЕ ВОПРОСЫ ============ -->
+  <!-- ============ 9. ЧАСТЫЕ ВОПРОСЫ ============ -->
   <section class="section section--beige faq" id="faq">
     <div class="container container--narrow">
       <h2 class="title reveal" data-i18n="faq.title">Частые вопросы</h2>
@@ -266,11 +372,11 @@
         </details>
         <details class="reveal">
           <summary data-i18n="faq.q2">Как проходит оплата?</summary>
-          <p data-i18n="faq.a2">Оплата переводом на карту перед занятием или пакетом из нескольких уроков. (заглушка — уточните условия)</p>
+          <p data-i18n="faq.a2">Оплата производится заранее за абонемент из 8 занятий. Подробнее — в разделе «Абонемент и правила».</p>
         </details>
         <details class="reveal">
           <summary data-i18n="faq.q3">Можно ли перенести или отменить урок?</summary>
-          <p data-i18n="faq.a3">Да, если предупредить не позднее чем за 24 часа. При более поздней отмене урок считается проведённым. (заглушка)</p>
+          <p data-i18n="faq.a3">Да, если сообщить не позднее чем за 8 часов до начала занятия. При более поздней отмене занятие засчитывается как проведённое.</p>
         </details>
         <details class="reveal">
           <summary data-i18n="faq.q4">Готовитесь к экзаменам?</summary>
@@ -278,13 +384,13 @@
         </details>
         <details class="reveal">
           <summary data-i18n="faq.q5">С какого возраста можно заниматься?</summary>
-          <p data-i18n="faq.a5">Занимаюсь с детьми от 7 лет, подростками и взрослыми. (заглушка)</p>
+          <p data-i18n="faq.a5">Работаю с детьми, подростками и взрослыми.</p>
         </details>
       </div>
     </div>
   </section>
 
-  <!-- ============ 9. КОНТАКТЫ ============ -->
+  <!-- ============ 10. КОНТАКТЫ ============ -->
   <section class="section section--beige contacts" id="contacts">
     <div class="container contacts__grid">
       <div class="contacts__list reveal">

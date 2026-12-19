@@ -543,3 +543,90 @@ p { margin: 0 0 .8em; }
 
 /* Временное маленькое фото на главном экране — не растягиваем сильно */
 .hero__photo--temp { max-width: 300px; }
+
+/* =========================================================
+   Образование в тетради
+   ========================================================= */
+.notebook__sub {
+  font-family: var(--f-head);
+  font-weight: 600;
+  font-size: 17px;
+  line-height: 28px;
+  text-transform: uppercase;
+  color: var(--red);
+  margin: 6px 0 0;
+}
+.notebook__list { margin: 0; padding-left: 18px; }
+.notebook__list li { margin: 0; }
+.notebook__list li::marker { color: var(--red); }
+
+.ticks { max-width: 520px; }
+
+/* =========================================================
+   Карточки форматов и цен
+   ========================================================= */
+.prices__grid { grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 56px 28px; }
+.price { max-width: 380px; }
+.price .polaroid { display: flex; flex-direction: column; height: 100%; }
+.price .polaroid__screen { aspect-ratio: 16 / 9; }
+.price__body { padding: 18px 6px 18px; display: flex; flex-direction: column; flex: 1; }
+.price__desc { font-size: 14px; line-height: 1.5; color: var(--ink-soft); margin-bottom: 10px; }
+.price__list { list-style: none; padding: 0; margin: 0 0 16px; font-size: 14px; }
+.price__list li { position: relative; padding-left: 22px; margin-bottom: 4px; }
+.price__list li::before { content: "✓"; position: absolute; left: 0; top: -2px; font-family: var(--f-hand); font-size: 20px; color: var(--red); }
+.price__rows { margin: auto 0 0; padding-top: 10px; border-top: 1.5px dashed rgba(29, 27, 26, .35); }
+.price__rows div { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 4px 0; }
+.price__rows dt { font-size: 14px; font-weight: 500; }
+.price__rows dd { margin: 0; font-family: var(--f-head); font-weight: 700; font-size: 26px; color: var(--red); white-space: nowrap; }
+.price__note { margin: 2px 0 0; font-size: 12px; color: #7a736c; text-align: right; }
+.prices__grid .price { height: 100%; }
+
+/* =========================================================
+   Абонемент и правила
+   ========================================================= */
+.section.rules { padding-top: 40px; }
+.card {
+  background: #f8f5ee var(--noise);
+  border: 1.5px dashed rgba(200, 57, 111, .45);
+  padding: 22px 22px 18px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, .08);
+}
+.card p { font-size: 14.5px; color: var(--ink-soft); }
+.card p:last-child { margin-bottom: 0; }
+.card__title { font-size: 20px; color: var(--red); margin-bottom: 12px; }
+
+.dot-list { list-style: none; padding: 0; margin: 0; font-size: 14.5px; color: var(--ink-soft); }
+.dot-list li { position: relative; padding-left: 20px; margin-bottom: 7px; }
+.dot-list li::before { content: ""; position: absolute; left: 4px; top: .6em; width: 7px; height: 7px; border-radius: 50%; background: var(--red); }
+
+.rules__top { display: grid; gap: 22px; margin-bottom: 44px; }
+.sub-card__head { display: flex; align-items: center; gap: 14px; margin-bottom: 12px; }
+.sub-card__num { font-family: var(--f-head); font-weight: 700; font-size: 72px; line-height: .9; color: var(--red); }
+.sub-card__label { font-family: var(--f-head); font-weight: 600; font-size: 18px; line-height: 1.15; text-transform: uppercase; }
+
+.rules__subtitle { font-size: clamp(22px, 3vw, 30px); text-align: center; color: var(--ink); margin-bottom: 22px; }
+.rules__list { list-style: none; padding: 0; margin: 0 0 22px; display: grid; gap: 18px; }
+.rule { position: relative; padding-left: 70px; }
+.rule__num {
+  position: absolute; left: 18px; top: 18px;
+  width: 36px; height: 36px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--red); color: var(--white);
+  font-family: var(--f-head); font-weight: 700; font-size: 18px;
+}
+.rule h4 { font-family: var(--f-head); font-weight: 600; font-size: 18px; text-transform: uppercase; margin: 6px 0 8px; line-height: 1.2; }
+
+.rules__notes { display: grid; gap: 18px; margin-bottom: 30px; }
+.rules__thanks { text-align: center; font-family: var(--f-hand); font-size: clamp(26px, 3.4vw, 36px); color: var(--red); margin: 0; line-height: 1.2; }
+
+@media (min-width: 720px) {
+  .rules__list, .rules__notes { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 900px) {
+  .rules__top { grid-template-columns: 1.1fr .9fr; }
+}
+@media (max-width: 719px) {
+  .rule { padding-left: 22px; }
+  .rule__num { position: static; margin-bottom: 8px; }
+}
+.section.start { padding-bottom: 56px; }
