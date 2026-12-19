@@ -264,9 +264,9 @@ p { margin: 0 0 .8em; }
 .polaroid__screen {
   aspect-ratio: 1;
   background:
-    radial-gradient(ellipse at 30% 20%, rgba(255,255,255,.08), transparent 60%),
+    radial-gradient(ellipse at 25% 15%, rgba(255,255,255,.16), transparent 60%),
     var(--noise),
-    #111;
+    linear-gradient(150deg, var(--red), var(--red-dark));
   color: var(--white);
   display: flex;
   flex-direction: column;
