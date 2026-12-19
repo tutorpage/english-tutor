@@ -686,3 +686,8 @@ p { margin: 0 0 .8em; }
 @media (prefers-reduced-motion: reduce) {
   .scribble { animation: none; }
 }
+
+/* Слова лежат за содержимым раздела */
+.section > .container, .section > .title { position: relative; z-index: 1; }
+.scribble { z-index: 0; opacity: var(--op, .28); }
+.scribble--dark { opacity: var(--op, .35); }

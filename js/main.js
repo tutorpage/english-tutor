@@ -42,3 +42,50 @@ if ('IntersectionObserver' in window) {
 // Год в подвале
 const year = document.getElementById('year');
 if (year) year.textContent = new Date().getFullYear();
+
+// Рукописные слова на фоне: случайно разбрасываются по всей площади каждого раздела
+(function () {
+  const WORDS = [
+    'English', 'I love English', "Let's talk!", 'Hello!', 'Hi!', 'Speak up!', 'Smile :)', 'Yes!', 'Wow!',
+    "Let's go!", 'Never stop learning', 'Think in English', 'Step by step', 'ABC', 'Awesome!', 'Bravo!',
+    'Nice!', 'Yay!', 'Learn', "Let's practise!", 'Practice makes perfect', 'Listen', 'Read & write',
+    'Talk!', 'Words', 'Grammar', 'Vocabulary', 'Learning is fun', 'Easy!', 'Cool', 'Fun!', 'A+',
+    'You can do it!', 'Well done!', 'Good job!', 'Keep calm & learn English', 'Dream big', 'Focus',
+    'Be on time', 'Homework :)', 'See you in class!', 'Ask me anything', 'Any questions?', 'Why? How?',
+    'Hmm...', 'Go go go!', 'Write me', 'Thank you!', 'Good luck!', 'OK!'
+  ];
+  const sections = document.querySelectorAll('main .section:not(.band)');
+  if (!sections.length) return;
+
+  const rnd = (a, b) => a + Math.random() * (b - a);
+  const pool = WORDS.slice().sort(() => Math.random() - 0.5);
+  let w = 0;
+  const nextWord = () => pool[w++ % pool.length];
+
+  const narrow = window.matchMedia('(max-width: 719px)').matches;
+  const cellH = narrow ? 220 : 170;
+  const cols = narrow ? 2 : 4;
+
+  sections.forEach((section) => {
+    const rows = Math.max(2, Math.round(section.offsetHeight / cellH));
+    const dark = !section.classList.contains('section--red');
+    for (let r = 0; r < rows; r++) {
+      for (let c = 0; c < cols; c++) {
+        if (Math.random() < (narrow ? 0.45 : 0.35)) continue; // пропуски, чтобы не было сетки
+        const el = document.createElement('span');
+        el.className = 'scribble' + (dark ? ' scribble--dark' : '');
+        el.setAttribute('aria-hidden', 'true');
+        el.textContent = nextWord();
+        const top = ((r + rnd(0.05, 0.85)) / rows) * 100;
+        const left = ((c + rnd(-0.1, 0.6)) / cols) * 100;
+        el.style.cssText =
+          'top:' + Math.min(top, 90).toFixed(1) + '%;left:' + Math.max(0, left).toFixed(1) + '%;' +
+          '--rot:' + rnd(-24, 24).toFixed(0) + 'deg;--sz:' + rnd(0.75, 1.35).toFixed(2) + ';' +
+          '--op:' + rnd(0.16, 0.34).toFixed(2) + ';' +
+          '--fd:' + rnd(6, 13).toFixed(1) + 's;--fdel:-' + rnd(0, 10).toFixed(1) + 's;' +
+          '--dx:' + rnd(-16, 16).toFixed(0) + 'px;--dy:' + rnd(-20, -6).toFixed(0) + 'px;--wob:' + rnd(-7, 7).toFixed(1) + 'deg';
+        section.prepend(el);
+      }
+    }
+  });
+})();
