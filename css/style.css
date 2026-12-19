@@ -717,7 +717,6 @@ p { margin: 0 0 .8em; }
 .notebook__ticks { list-style: none; margin: 4px 0 0; padding: 0; }
 .notebook__ticks li { position: relative; padding-left: 26px; }
 .notebook__ticks li::before { content: "✓"; position: absolute; left: 0; top: 0; font-family: var(--f-hand); font-size: 22px; color: var(--red); }
-.notebook__cta { margin-top: 22px; }
 
 /* Кнопки листания */
 .notebook__flip {
