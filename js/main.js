@@ -63,26 +63,22 @@ if (notebook) {
   }));
 }
 
-// Автоматическое перелистывание тетради: каждые 8 секунд, пока она на экране
-if (notebook && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  let visible = false, paused = false, stopped = false, timer = null;
-  const tick = () => {
-    if (!visible || paused || stopped) return;
-    setNotebookPage(notebook.dataset.page === '1' ? 2 : 1, true);
+// Тетрадь листается при прокрутке: когда её середина поднимается выше 60% высоты экрана — страница 2
+if (notebook) {
+  let lastAuto = null;
+  const update = () => {
+    const r = notebook.getBoundingClientRect();
+    const vh = window.innerHeight;
+    if (r.bottom < 0 || r.top > vh) return;          // тетрадь не на экране
+    const want = (r.top + r.height / 2) < vh * 0.6 ? 2 : 1;
+    if (want !== lastAuto) {                          // меняем только при пересечении порога
+      lastAuto = want;
+      if (notebook.dataset.page !== String(want)) setNotebookPage(want, true);
+    }
   };
-  const restart = () => { clearInterval(timer); timer = setInterval(tick, 8000); };
-  if ('IntersectionObserver' in window) {
-    new IntersectionObserver((entries) => {
-      visible = entries[0].isIntersecting;
-      if (visible) restart();
-    }, { threshold: 0.5 }).observe(notebook);
-  }
-  notebook.addEventListener('mouseenter', () => { paused = true; });
-  notebook.addEventListener('mouseleave', () => { paused = false; restart(); });
-  notebook.addEventListener('focusin', () => { paused = true; });
-  notebook.addEventListener('focusout', () => { paused = false; });
-  // Посетитель листает сам — автолистание больше не мешает
-  notebook.querySelectorAll('[data-flip]').forEach((b) => b.addEventListener('click', () => { stopped = true; clearInterval(timer); }));
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
 }
 
 // Год в подвале
