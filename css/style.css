@@ -295,7 +295,7 @@ p { margin: 0 0 .8em; }
 .hero__grid { display: grid; gap: 48px; align-items: center; }
 .hero__text { text-align: center; position: relative; }
 .hero__title { font-size: clamp(46px, 9vw, 92px); font-weight: 600; letter-spacing: .01em; margin-bottom: 16px; }
-.hero__subtitle { font-size: 15px; opacity: .9; margin-bottom: 26px; }
+.hero__subtitle { font-size: 18px; font-weight: 600; line-height: 1.4; margin-bottom: 28px; text-shadow: 0 1px 2px rgba(0, 0, 0, .15); }
 .hero__photo { width: min(78%, 360px); margin: 0 auto; }
 .doodle--hero { display: none; }
 
@@ -506,7 +506,7 @@ p { margin: 0 0 .8em; }
   .hero { padding: 80px 0 120px; }
   .hero__grid { grid-template-columns: 1.1fr .9fr; }
   .hero__text { text-align: left; }
-  .hero__subtitle { font-size: 17px; }
+  .hero__subtitle { font-size: clamp(20px, 1.9vw, 26px); padding-left: 16px; border-left: 4px solid var(--white); }
   .hero__photo { width: 100%; max-width: 400px; }
   .doodle--hero { display: block; position: absolute; right: 0; bottom: -70px; width: 120px; }
   .scribble--desk { display: block; }
