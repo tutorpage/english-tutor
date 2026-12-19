@@ -54,7 +54,8 @@ const I18N_UK = {
   'where.addr': '— м.&nbsp;Одеса, вул.&nbsp;Михайла Грушевського,&nbsp;30г, 4&nbsp;будинок, 4&nbsp;парадна, 1&nbsp;поверх, офіс&nbsp;329',
   'price.adults': 'Дорослі · 60 хв',
   'price.kids': 'Діти · 45 хв',
-  'price.sub': 'Абонемент <small>8 занять на місяць · 2 рази на тиждень</small>',
+  'price.subTitle': 'Абонемент',
+  'price.subMeta': '8 занять на місяць · 2 рази на тиждень',
   'price.perLesson': 'за заняття',
   'price.perPerson': 'ціна з людини',
 

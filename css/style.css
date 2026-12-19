@@ -662,3 +662,10 @@ p { margin: 0 0 .8em; }
   font-family: var(--f-body); font-weight: 400; font-size: 12px;
   letter-spacing: 0; text-transform: none; color: #7a736c;
 }
+.price__per {
+  margin-left: 6px; padding: 1px 7px;
+  border: 1px solid var(--red); border-radius: 3px;
+  font-family: var(--f-body); font-weight: 500; font-size: 11px;
+  letter-spacing: 0; text-transform: none; color: var(--red);
+  white-space: nowrap; vertical-align: 1px;
+}
