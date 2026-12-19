@@ -10,7 +10,6 @@ const I18N_UK = {
   'logo': 'Анастасія Мешкурова',
   'nav.aria': 'Розділи сайту',
   'nav.about': 'Про мене',
-  'nav.lessons': 'Підхід',
   'nav.prices': 'Ціни',
   'nav.rules': 'Абонемент',
   'nav.visit': 'Правила',
