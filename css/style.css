@@ -860,3 +860,12 @@ p { margin: 0 0 .8em; }
   box-decoration-break: clone; -webkit-box-decoration-break: clone;
   color: var(--ink);
 }
+/* «Освіта» — в том же стиле, что заголовок страницы: ровно, с маркером */
+.notebook__page .notebook__sub {
+  display: inline-block;
+  font-family: var(--f-head); font-weight: 600; text-transform: uppercase;
+  font-size: 21px; line-height: 1.15; letter-spacing: .02em; color: var(--ink);
+  padding: 0 7px; margin: 6px 0 4px -7px;
+  background: linear-gradient(to bottom, transparent 22%, rgba(240, 128, 172, .55) 22% 100%);
+  border-radius: 2px 8px 3px 10px;
+}
