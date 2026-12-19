@@ -785,3 +785,28 @@ p { margin: 0 0 .8em; }
   .notebook { max-width: 700px; }
   .hero__photo { max-width: 520px; }
 }
+
+/* Цифры на главном экране, под кнопкой */
+.hero__stats {
+  list-style: none; margin: 34px 0 0; padding: 0;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 14px 34px;
+}
+.hero__stats li { display: flex; align-items: center; gap: 10px; text-align: left; }
+.hero__stats b {
+  font-family: var(--f-head); font-weight: 700; line-height: 1;
+  font-size: clamp(40px, 4.4vw, 56px);
+}
+.hero__stats span {
+  font-family: var(--f-head); font-weight: 600; text-transform: uppercase;
+  font-size: 13px; line-height: 1.2; letter-spacing: .03em; opacity: .9;
+}
+.hero__stats li + li { padding-left: 34px; border-left: 1.5px dashed rgba(255, 255, 255, .5); }
+@media (min-width: 900px) { .hero__stats { justify-content: flex-start; } }
+@media (max-width: 600px) {
+  .hero__stats { flex-wrap: nowrap; gap: 0; }
+  .hero__stats li { flex: 1; flex-direction: column; gap: 4px; text-align: center; }
+  .hero__stats li + li { padding-left: 0; }
+  .hero__stats span { font-size: 11.5px; }
+}
+/* Справа от тетради теперь только фото */
+.stats__photo { margin: 0 auto; }
