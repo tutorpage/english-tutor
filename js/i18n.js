@@ -11,7 +11,6 @@ const I18N_UK = {
   'nav.aria': 'Розділи сайту',
   'nav.about': 'Про мене',
   'nav.prices': 'Ціни',
-  'nav.rules': 'Абонемент',
   'nav.visit': 'Правила',
   'nav.faq': 'Питання',
   'nav.contacts': 'Контакти',
