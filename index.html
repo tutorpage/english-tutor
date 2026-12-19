@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Montserrat:wght@400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261219w">
+  <link rel="stylesheet" href="css/style.css?v=20261219x">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -73,26 +73,47 @@
   <section class="section section--beige about" id="about">
     <div class="container about__grid">
 
-      <article class="notebook reveal">
-        <div class="notebook__pin">
-          <div class="polaroid polaroid--small" style="--rot:-6deg">
-            <div class="photo photo--square"><img src="images/anastasia-square.jpg" alt="Анастасия Мешкурова" width="600" height="600" loading="lazy"></div>
+      <article class="notebook reveal" data-page="1">
+        <div class="notebook__pages">
+          <div class="notebook__page notebook__page--1">
+              <div class="notebook__pin">
+                <div class="polaroid polaroid--small" style="--rot:-6deg">
+                  <div class="photo photo--square"><img src="images/anastasia-square.jpg" alt="Анастасия Мешкурова" width="600" height="600" loading="lazy"></div>
+                </div>
+                <svg class="clip" viewBox="0 0 20 50" aria-hidden="true"><path d="M6 46V10a4 4 0 0 1 8 0v30a2 2 0 0 1-4 0V14"/></svg>
+              </div>
+              <h2 class="hand-title" data-i18n="about.title">Обо мне</h2>
+              <div class="notebook__text">
+                <p data-i18n="about.p1">Здравствуйте! Я — преподаватель английского языка с более чем 8-летним опытом преподавания.</p>
+                <h3 class="notebook__sub" data-i18n="about.edu">Образование</h3>
+                <ul class="notebook__list">
+                  <li data-i18n="about.edu1">Бакалавр по специальности «Германские языки и литературы (включая перевод)», первый язык — английский.</li>
+                  <li data-i18n="about.edu2">Магистр по специальности «Германские языки и литературы».</li>
+                  <li data-i18n="about.edu3">Аспирантка Одесского национального университета имени И.&nbsp;И.&nbsp;Мечникова, специальность — германские языки.</li>
+                </ul>
+              </div>
+              <div class="polaroid polaroid--small notebook__pic" style="--rot:4deg">
+                <div class="photo photo--wide"><img src="images/anastasia.jpg" alt="Анастасия Мешкурова" width="720" height="960" loading="lazy" style="object-position:50% 35%"></div>
+              </div>
           </div>
-          <svg class="clip" viewBox="0 0 20 50" aria-hidden="true"><path d="M6 46V10a4 4 0 0 1 8 0v30a2 2 0 0 1-4 0V14"/></svg>
+          <div class="notebook__page notebook__page--2" id="lessons">
+            <h2 class="hand-title" data-i18n="approach.title">Опыт и профессиональный подход</h2>
+            <div class="notebook__text">
+              <p data-i18n="approach.text">В своей работе я сочетаю современный коммуникативный подход, системное изучение грамматики и практическое использование языка. Для меня важно не просто научить ученика выполнять упражнения, а помочь ему понимать английский и свободно выражать собственные мысли.</p>
+              <ul class="notebook__ticks">
+              <li data-i18n="approach.t1">Более 8 лет опыта преподавания английского языка.</li>
+              <li data-i18n="approach.t2">Опыт работы с детьми, подростками и взрослыми.</li>
+              <li data-i18n="approach.t3">Коммуникативная методика обучения.</li>
+              <li data-i18n="approach.t4">Индивидуальный подход к целям, потребностям и уровню каждого ученика.</li>
+              <li data-i18n="approach.t5">Сочетание теории с практикой: speaking, listening, reading и writing.</li>
+            </ul>
+            </div>
+            <a href="#contacts" class="btn btn--filled notebook__cta" data-i18n="cta.lesson">записаться на урок</a>
+          </div>
         </div>
-        <h2 class="hand-title" data-i18n="about.title">Обо мне</h2>
-        <div class="notebook__text">
-          <p data-i18n="about.p1">Здравствуйте! Я — преподаватель английского языка с более чем 8-летним опытом преподавания.</p>
-          <h3 class="notebook__sub" data-i18n="about.edu">Образование</h3>
-          <ul class="notebook__list">
-            <li data-i18n="about.edu1">Бакалавр по специальности «Германские языки и литературы (включая перевод)», первый язык — английский.</li>
-            <li data-i18n="about.edu2">Магистр по специальности «Германские языки и литературы».</li>
-            <li data-i18n="about.edu3">Аспирантка Одесского национального университета имени И.&nbsp;И.&nbsp;Мечникова, специальность — германские языки.</li>
-          </ul>
-        </div>
-        <div class="polaroid polaroid--small notebook__pic" style="--rot:4deg">
-          <div class="photo photo--wide"><img src="images/anastasia.jpg" alt="Анастасия Мешкурова" width="720" height="960" loading="lazy" style="object-position:50% 35%"></div>
-        </div>
+        <button type="button" class="notebook__flip notebook__flip--next" data-flip="2"><span data-i18n="nb.next">листай</span> <span aria-hidden="true">→</span></button>
+        <button type="button" class="notebook__flip notebook__flip--prev" data-flip="1"><span aria-hidden="true">←</span> <span data-i18n="nb.prev">назад</span></button>
+        <span class="notebook__count" aria-hidden="true"><b class="notebook__cur">1</b> / 2</span>
       </article>
 
       <div class="stats">
@@ -115,30 +136,6 @@
     </div>
   </section>
 
-  <!-- ============ 4. ОПЫТ И ПОДХОД ============ -->
-  <section class="section section--red torn-top lessons" id="lessons">
-
-    <div class="container lessons__grid">
-      <div class="lessons__text reveal">
-        <h2 class="title title--light" data-i18n="approach.title">Опыт и профессиональный подход</h2>
-        <p data-i18n="approach.text">В своей работе я сочетаю современный коммуникативный подход, системное изучение грамматики и практическое использование языка. Для меня важно не просто научить ученика выполнять упражнения, а помочь ему понимать английский и свободно выражать собственные мысли.</p>
-        <ul class="ticks">
-          <li data-i18n="approach.t1">Более 8 лет опыта преподавания английского языка.</li>
-          <li data-i18n="approach.t2">Опыт работы с детьми, подростками и взрослыми.</li>
-          <li data-i18n="approach.t3">Коммуникативная методика обучения.</li>
-          <li data-i18n="approach.t4">Индивидуальный подход к целям, потребностям и уровню каждого ученика.</li>
-          <li data-i18n="approach.t5">Сочетание теории с практикой: speaking, listening, reading и writing.</li>
-        </ul>
-        <a href="#contacts" class="btn btn--outline" data-i18n="cta.lesson">записаться на урок</a>
-      </div>
-
-      <div class="collage reveal" aria-hidden="true">
-        <div class="polaroid collage__a tape" style="--rot:-8deg;--tape-x:42%;--tape-rot:8deg"><div class="photo photo--square"><img src="images/anastasia-square.jpg" alt="" width="600" height="600" loading="lazy"></div></div>
-        <div class="polaroid collage__b tape" style="--rot:5deg"><div class="photo photo--square"><img src="images/anastasia-square.jpg" alt="" width="600" height="600" loading="lazy"></div></div>
-        <div class="polaroid collage__c tape" style="--rot:-2deg;--tape-x:62%;--tape-rot:-10deg"><div class="photo photo--square"><img src="images/anastasia-square.jpg" alt="" width="600" height="600" loading="lazy"></div></div>
-      </div>
-    </div>
-  </section>
 
   <!-- ============ 6. ФОРМАТЫ ЗАНЯТИЙ И ЦЕНЫ ============ -->
   <section class="section section--paper torn-top torn-bottom band" id="prices">
@@ -385,7 +382,7 @@
   <div class="container">© <span id="year">2026</span> <span data-i18n="footer">Анастасия Мешкурова · репетитор английского языка</span></div>
 </footer>
 
-<script src="js/i18n.js?v=20261219w"></script>
-<script src="js/main.js?v=20261219w"></script>
+<script src="js/i18n.js?v=20261219x"></script>
+<script src="js/main.js?v=20261219x"></script>
 </body>
 </html>

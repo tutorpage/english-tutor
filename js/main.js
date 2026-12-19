@@ -24,19 +24,43 @@ if ('IntersectionObserver' in window) {
   const navIo = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
       if (!entry.isIntersecting) return;
-      navLinks.forEach((a) => {
-        const active = a.getAttribute('href') === '#' + entry.target.id;
-        a.classList.toggle('is-active', active);
-        if (active) {
-          const nav = a.parentElement;
-          if (nav.scrollWidth > nav.clientWidth) {
-            nav.scrollTo({ left: a.offsetLeft - nav.clientWidth / 2 + a.offsetWidth / 2, behavior: 'smooth' });
-          }
-        }
-      });
+      let id = entry.target.id;
+      if (notebook && (id === 'about' || id === 'lessons')) id = notebook.dataset.page === '2' ? 'lessons' : 'about';
+      highlightNav(id);
     });
   }, { rootMargin: '-45% 0px -50% 0px' });
   sections.forEach((s) => navIo.observe(s));
+}
+
+function highlightNav(id) {
+  navLinks.forEach((a) => {
+    const active = a.getAttribute('href') === '#' + id;
+    a.classList.toggle('is-active', active);
+    if (active) {
+      const nav = a.parentElement;
+      if (nav.scrollWidth > nav.clientWidth) {
+        nav.scrollTo({ left: a.offsetLeft - nav.clientWidth / 2 + a.offsetWidth / 2, behavior: 'smooth' });
+      }
+    }
+  });
+}
+
+// Тетрадь: две страницы, «Обо мне» и «Опыт и подход»
+const notebook = document.querySelector('.notebook[data-page]');
+function setNotebookPage(n, quiet) {
+  if (!notebook) return;
+  notebook.dataset.page = String(n);
+  notebook.querySelectorAll('.notebook__page').forEach((p, i) => { p.inert = (i + 1) !== n; });
+  const cur = notebook.querySelector('.notebook__cur');
+  if (cur) cur.textContent = n;
+  if (!quiet) highlightNav(n === 2 ? 'lessons' : 'about');
+}
+if (notebook) {
+  setNotebookPage(location.hash === '#lessons' ? 2 : 1, true);
+  notebook.querySelectorAll('[data-flip]').forEach((b) => b.addEventListener('click', () => setNotebookPage(+b.dataset.flip)));
+  document.querySelectorAll('a[href="#lessons"], a[href="#about"]').forEach((a) => a.addEventListener('click', () => {
+    setNotebookPage(a.getAttribute('href') === '#lessons' ? 2 : 1);
+  }));
 }
 
 // Год в подвале

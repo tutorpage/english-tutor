@@ -691,3 +691,55 @@ p { margin: 0 0 .8em; }
 .section > .container, .section > .title { position: relative; z-index: 1; }
 .scribble { z-index: 0; opacity: var(--op, .28); }
 .scribble--dark { opacity: var(--op, .35); }
+
+/* =========================================================
+   Тетрадь из двух страниц: «Обо мне» ↔ «Опыт и подход»
+   ========================================================= */
+.notebook { background: none; padding: 0; perspective: 2200px; }
+.notebook__pages { display: grid; }
+.notebook__page {
+  grid-area: 1 / 1;
+  position: relative;
+  background:
+    linear-gradient(90deg, transparent 38px, rgba(200, 57, 111, .45) 38px, rgba(200, 57, 111, .45) 40px, transparent 40px),
+    repeating-linear-gradient(to bottom, transparent 0 27px, var(--paper-line) 27px 28px),
+    #f6f1e4;
+  padding: 120px 22px 70px 54px;
+  transform-origin: left center;
+  transition: transform .9s cubic-bezier(.45, .05, .25, 1), box-shadow .9s;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.notebook__page--1 { z-index: 2; }
+.notebook__page--2 { z-index: 1; padding-top: 56px; }
+.notebook[data-page="2"] .notebook__page--1 { transform: rotateY(-178deg); box-shadow: -20px 0 30px rgba(0,0,0,.15); }
+
+.notebook__ticks { list-style: none; margin: 4px 0 0; padding: 0; }
+.notebook__ticks li { position: relative; padding-left: 26px; }
+.notebook__ticks li::before { content: "✓"; position: absolute; left: 0; top: 0; font-family: var(--f-hand); font-size: 22px; color: var(--red); }
+.notebook__cta { margin-top: 22px; }
+
+/* Кнопки листания */
+.notebook__flip {
+  position: absolute; bottom: 16px; z-index: 3;
+  font-family: var(--f-hand); font-size: 24px; line-height: 1;
+  color: var(--red); background: none; border: 0; padding: 6px 4px; cursor: pointer;
+  transition: transform .2s, opacity .3s;
+}
+.notebook__flip:hover { transform: translateX(4px); }
+.notebook__flip--prev:hover { transform: translateX(-4px); }
+.notebook__flip:focus-visible { outline: 2px dashed var(--red); outline-offset: 2px; }
+.notebook__flip--next { right: 22px; animation: nb-hint 2.4s ease-in-out infinite; }
+.notebook__flip--prev { left: 54px; }
+.notebook[data-page="1"] .notebook__flip--prev,
+.notebook[data-page="2"] .notebook__flip--next { opacity: 0; pointer-events: none; }
+.notebook__count {
+  position: absolute; bottom: 22px; left: 50%; z-index: 3; translate: -50% 0;
+  font-family: var(--f-head); font-size: 13px; letter-spacing: .08em; color: var(--ink-soft);
+}
+.notebook__count b { color: var(--red); }
+@keyframes nb-hint { 0%, 100% { translate: 0 0; } 50% { translate: 6px 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .notebook__page { transition: none; }
+  .notebook__flip--next { animation: none; }
+}
