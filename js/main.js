@@ -1,3 +1,9 @@
+// Порядковый номер для поочерёдного появления соседних карточек
+document.querySelectorAll(".reveal").forEach((el) => {
+  const sibs = [...el.parentElement.children].filter((c) => c.classList.contains("reveal"));
+  if (sibs.length > 1) el.style.setProperty("--i", sibs.indexOf(el));
+});
+
 // Плавное появление блоков при прокрутке
 const revealItems = document.querySelectorAll('.reveal');
 if ('IntersectionObserver' in window) {
@@ -5,6 +11,8 @@ if ('IntersectionObserver' in window) {
     entries.forEach((entry) => {
       if (entry.isIntersecting) {
         entry.target.classList.add('is-visible');
+        const t = entry.target;
+        setTimeout(() => t.style.removeProperty('--i'), 1600); // дальше наведение без задержки
         io.unobserve(entry.target);
       }
     });
@@ -83,6 +91,24 @@ if (notebook) {
   window.addEventListener('resize', update);
   spreadMq.addEventListener('change', () => setNotebookPage(+notebook.dataset.page, true));
   update();
+}
+
+// Цифры на главном экране считаются от нуля
+if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.querySelectorAll('.hero__stats b').forEach((b, i) => {
+    const m = b.textContent.match(/^(\d+)(.*)$/);
+    if (!m) return;
+    const end = +m[1], tail = m[2];
+    b.textContent = '0' + tail;
+    const start = performance.now() + 650 + i * 150, dur = 900;
+    const step = (t) => {
+      const p = Math.min(1, Math.max(0, (t - start) / dur));
+      b.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))) + tail;
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+    setTimeout(() => { b.textContent = end + tail; }, 2600); // страховка: итоговое число в любом случае
+  });
 }
 
 // Год в подвале
