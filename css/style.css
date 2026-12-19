@@ -750,7 +750,7 @@ p { margin: 0 0 .8em; }
   gap: 14px; align-items: center;
   padding: 14px 20px 14px 14px;
   background: #fbf8f1 var(--noise);
-  border: 1.5px dashed rgba(200, 57, 111, .55);
+  border: 0;
   box-shadow: 0 8px 18px rgba(0, 0, 0, .1);
   text-align: left; font-size: 14px; line-height: 1.45; color: var(--ink-soft);
   transform: rotate(-1deg);
