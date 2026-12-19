@@ -839,3 +839,24 @@ p { margin: 0 0 .8em; }
   .notebook__pages { position: relative; }
   .notebook__flip, .notebook__count { display: none; }
 }
+
+/* Тетрадь: текст «от руки», заголовки ровные и выделены маркером */
+.notebook__page .notebook__text {
+  font-family: var(--f-hand); font-weight: 500;
+  font-size: 23px; line-height: 28px; color: #2f3b57;   /* цвет шариковой ручки */
+}
+.notebook__page .notebook__text p { margin: 0 0 0; }
+.notebook__page .notebook__sub {
+  font-family: var(--f-hand); font-weight: 700; text-transform: none;
+  font-size: 25px; line-height: 28px; letter-spacing: 0; margin: 0;
+}
+.notebook__page .notebook__ticks li::before { top: -1px; }
+.notebook__page .hand-title {
+  transform: none; border-bottom: 0;
+  padding: 0 8px; margin-left: -8px;
+  background: linear-gradient(to bottom, transparent 22%, rgba(240, 128, 172, .55) 22% 100%);
+  line-height: 1.15;
+  border-radius: 2px 8px 3px 10px;
+  box-decoration-break: clone; -webkit-box-decoration-break: clone;
+  color: var(--ink);
+}
