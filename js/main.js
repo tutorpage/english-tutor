@@ -93,6 +93,16 @@ if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   });
 }
 
+// На телефоне кнопки «Записаться» ведут сразу к контактам (на ПК — к блоку «Как начать»)
+document.querySelectorAll('a[href="#start"]').forEach((a) => a.addEventListener('click', (e) => {
+  if (!window.matchMedia('(max-width: 899px)').matches) return;
+  const target = document.getElementById('contacts');
+  if (!target) return;
+  e.preventDefault();
+  target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  history.replaceState(null, '', '#contacts');
+}));
+
 // Год в подвале
 const year = document.getElementById('year');
 if (year) year.textContent = new Date().getFullYear();
