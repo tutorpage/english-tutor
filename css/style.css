@@ -435,7 +435,7 @@ p { margin: 0 0 .8em; }
 /* =========================================================
    8. FAQ
    ========================================================= */
-.faq { padding-top: 40px; padding-bottom: 80px; }
+.faq { padding-top: 90px; padding-bottom: 80px; }
 .faq__list details { border-bottom: 1.5px dashed rgba(29, 27, 26, .45); }
 .faq__list summary {
   list-style: none;
@@ -669,3 +669,7 @@ p { margin: 0 0 .8em; }
   letter-spacing: 0; text-transform: none; color: var(--red);
   white-space: nowrap; vertical-align: 1px;
 }
+
+/* Контакты внутри блока «Как начать» */
+.start .contacts__grid { padding-top: 32px; }
+.start .contacts__photo .photo--cutout { box-shadow: 14px 14px 0 var(--red), var(--shadow); }
