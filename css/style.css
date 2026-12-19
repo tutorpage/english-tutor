@@ -763,3 +763,25 @@ p { margin: 0 0 .8em; }
 .where__item > span { display: block; }
 .where__item b { display: block; margin-bottom: 2px; font-size: 20px; letter-spacing: .04em; }
 .hero__cta { position: relative; display: inline-block; }
+
+/* =========================================================
+   Широкая версия для ПК
+   ========================================================= */
+@media (min-width: 1200px) {
+  .container { max-width: 1320px; padding: 0 32px; }
+  .container--narrow { max-width: 900px; }
+  .offer__text { max-width: 980px; }
+  .notebook { max-width: 640px; }
+  .notebook__pic { max-width: 270px; }
+  .hero__photo { max-width: 470px; }
+  .price { max-width: 420px; }
+  .contacts__list { max-width: 540px; }
+  .contacts__photo { width: min(72%, 400px); }
+  .where__item { max-width: 560px; }
+  .stats__photo { width: min(70%, 360px); }
+}
+@media (min-width: 1600px) {
+  .container, .topbar .container { max-width: 1480px; }
+  .notebook { max-width: 700px; }
+  .hero__photo { max-width: 520px; }
+}
