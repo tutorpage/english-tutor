@@ -73,25 +73,7 @@ if (notebook) {
   }));
 }
 
-// Тетрадь листается при прокрутке: когда её середина поднимается выше 60% высоты экрана — страница 2
-if (notebook) {
-  let lastAuto = null;
-  const update = () => {
-    if (spreadMq.matches) return;                    // разворот: листать не нужно
-    const r = notebook.getBoundingClientRect();
-    const vh = window.innerHeight;
-    if (r.bottom < 0 || r.top > vh) return;          // тетрадь не на экране
-    const want = (r.top + r.height / 2) < vh * 0.6 ? 2 : 1;
-    if (want !== lastAuto) {                          // меняем только при пересечении порога
-      lastAuto = want;
-      if (notebook.dataset.page !== String(want)) setNotebookPage(want, true);
-    }
-  };
-  window.addEventListener('scroll', update, { passive: true });
-  window.addEventListener('resize', update);
-  spreadMq.addEventListener('change', () => setNotebookPage(+notebook.dataset.page, true));
-  update();
-}
+// Тетрадь листается только кнопками «листай / назад» — сама не перелистывается
 
 // Цифры на главном экране считаются от нуля
 if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
