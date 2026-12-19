@@ -674,3 +674,9 @@ p { margin: 0 0 .8em; }
 /* Контакты внутри блока «Как начать» */
 .start .contacts__grid { padding-top: 32px; }
 .start .contacts__photo .photo--cutout { box-shadow: 14px 14px 0 var(--red), var(--shadow); }
+
+/* Один крупный факт «8+ лет опыта» рядом с фото */
+.stats .stat__num { font-size: clamp(72px, 9vw, 120px); color: var(--red); }
+.stats .stat__label { font-size: clamp(16px, 1.6vw, 20px); }
+.stats .doodle--stat { width: 110px; margin: 6px 0 4px 30%; }
+.stats__photo { margin-top: 0; }
