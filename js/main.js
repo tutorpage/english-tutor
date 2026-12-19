@@ -63,6 +63,28 @@ if (notebook) {
   }));
 }
 
+// Автоматическое перелистывание тетради: каждые 8 секунд, пока она на экране
+if (notebook && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  let visible = false, paused = false, stopped = false, timer = null;
+  const tick = () => {
+    if (!visible || paused || stopped) return;
+    setNotebookPage(notebook.dataset.page === '1' ? 2 : 1, true);
+  };
+  const restart = () => { clearInterval(timer); timer = setInterval(tick, 8000); };
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver((entries) => {
+      visible = entries[0].isIntersecting;
+      if (visible) restart();
+    }, { threshold: 0.5 }).observe(notebook);
+  }
+  notebook.addEventListener('mouseenter', () => { paused = true; });
+  notebook.addEventListener('mouseleave', () => { paused = false; restart(); });
+  notebook.addEventListener('focusin', () => { paused = true; });
+  notebook.addEventListener('focusout', () => { paused = false; });
+  // Посетитель листает сам — автолистание больше не мешает
+  notebook.querySelectorAll('[data-flip]').forEach((b) => b.addEventListener('click', () => { stopped = true; clearInterval(timer); }));
+}
+
 // Год в подвале
 const year = document.getElementById('year');
 if (year) year.textContent = new Date().getFullYear();
