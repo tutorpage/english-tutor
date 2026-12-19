@@ -51,7 +51,7 @@ const I18N_UK = {
   'where.online.h': 'Онлайн',
   'where.online.p': '— з будь-якого міста',
   'where.offline.h': 'Очно',
-  'where.addr': '— м.&nbsp;Одеса, вул.&nbsp;Михайла Грушевського,&nbsp;30г, 4&nbsp;будинок, 4&nbsp;парадна, 1&nbsp;поверх, 329',
+  'where.addr': '— м.&nbsp;Одеса, вул.&nbsp;Михайла Грушевського,&nbsp;30г, 4&nbsp;будинок, 4&nbsp;парадна, 1&nbsp;поверх, офіс&nbsp;329',
   'price.adults': 'Дорослі · 60 хв',
   'price.kids': 'Діти · 45 хв',
   'price.perPerson': 'ціна з людини',
@@ -136,7 +136,7 @@ const I18N_UK = {
 
   'contacts.title': 'Зв’язатися зі мною',
   'contacts.addr.h': 'Адреса для очних занять',
-  'contacts.addr': 'м.&nbsp;Одеса, вул.&nbsp;Михайла Грушевського,&nbsp;30г, 4&nbsp;будинок, 4&nbsp;парадна, 1&nbsp;поверх, 329',
+  'contacts.addr': 'м.&nbsp;Одеса, вул.&nbsp;Михайла Грушевського,&nbsp;30г, 4&nbsp;будинок, 4&nbsp;парадна, 1&nbsp;поверх, офіс&nbsp;329',
   'footer': 'Анастасія Мешкурова · репетитор англійської мови',
 };
 
