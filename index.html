@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Montserrat:wght@400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261219c">
+  <link rel="stylesheet" href="css/style.css?v=20261219d">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -56,11 +56,9 @@
         <svg class="doodle doodle--hero" viewBox="0 0 120 90" aria-hidden="true"><path d="M10 10c40 0 70 10 80 30s-10 35-30 25 0-40 40-45" /><path d="M95 14l7 6-8 5" /></svg>
       </div>
 
-      <div class="hero__photo hero__photo--temp reveal">
-        <!-- ВРЕМЕННО: маленький квадратный портрет. Когда будет вертикальное фото —
-             положить его в images/hero.jpg, заменить src, photo--square → photo--tall и убрать hero__photo--temp -->
-        <div class="photo photo--cutout photo--square">
-          <img src="images/anastasia-avatar.jpg" alt="Анастасия Мешкурова" width="176" height="176">
+      <div class="hero__photo reveal">
+        <div class="photo photo--cutout photo--tall">
+          <img src="images/anastasia.jpg" alt="Анастасия Мешкурова" width="720" height="960">
         </div>
       </div>
     </div>
@@ -80,7 +78,7 @@
       <article class="notebook reveal">
         <div class="notebook__pin">
           <div class="polaroid polaroid--small" style="--rot:-6deg">
-            <div class="photo photo--square"><img src="images/anastasia-avatar.jpg" alt="Анастасия Мешкурова" width="176" height="176"></div>
+            <div class="photo photo--square"><img src="images/anastasia-square.jpg" alt="Анастасия Мешкурова" width="600" height="600" loading="lazy"></div>
           </div>
           <svg class="clip" viewBox="0 0 20 50" aria-hidden="true"><path d="M6 46V10a4 4 0 0 1 8 0v30a2 2 0 0 1-4 0V14"/></svg>
         </div>
@@ -95,7 +93,7 @@
           </ul>
         </div>
         <div class="polaroid polaroid--small notebook__pic" style="--rot:4deg">
-          <div class="photo photo--wide"><div class="photo__empty"><span data-i18n="ph.city">фото диплома / сертификата</span></div></div>
+          <div class="photo photo--wide"><img src="images/anastasia.jpg" alt="Анастасия Мешкурова" width="720" height="960" loading="lazy" style="object-position:50% 35%"></div>
         </div>
       </article>
 
@@ -112,7 +110,7 @@
           <span class="stat__num">8</span><span class="stat__label" data-i18n="stat.sub">занятий<br>в абонементе</span>
         </div>
         <div class="stats__photo reveal">
-          <div class="photo photo--cutout photo--square"><div class="photo__empty"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg><span>ваше фото</span></div></div>
+          <div class="photo photo--cutout photo--square"><img src="images/anastasia-square.jpg" alt="Анастасия Мешкурова" width="600" height="600" loading="lazy"></div>
         </div>
       </div>
 
@@ -139,9 +137,9 @@
       </div>
 
       <div class="collage reveal" aria-hidden="true">
-        <div class="polaroid collage__a" style="--rot:-8deg"><div class="photo photo--square"><div class="photo__empty"><span>фото</span></div></div></div>
-        <div class="polaroid collage__b tape" style="--rot:5deg"><div class="photo photo--square"><div class="photo__empty"><span>фото</span></div></div></div>
-        <div class="polaroid collage__c" style="--rot:-2deg"><div class="photo photo--square"><div class="photo__empty"><span>фото</span></div></div></div>
+        <div class="polaroid collage__a" style="--rot:-8deg"><div class="photo photo--square"><img src="images/anastasia-square.jpg" alt="" width="600" height="600" loading="lazy"></div></div>
+        <div class="polaroid collage__b tape" style="--rot:5deg"><div class="photo photo--square"><img src="images/anastasia-square.jpg" alt="" width="600" height="600" loading="lazy"></div></div>
+        <div class="polaroid collage__c" style="--rot:-2deg"><div class="photo photo--square"><img src="images/anastasia-square.jpg" alt="" width="600" height="600" loading="lazy"></div></div>
       </div>
     </div>
   </section>
@@ -374,7 +372,7 @@
       </div>
 
       <div class="contacts__photo reveal">
-        <div class="photo photo--cutout photo--tall"><div class="photo__empty"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg><span>ваше фото</span></div></div>
+        <div class="photo photo--cutout photo--tall"><img src="images/anastasia.jpg" alt="Анастасия Мешкурова" width="720" height="960" loading="lazy"></div>
       </div>
     </div>
   </section>
@@ -385,7 +383,7 @@
   <div class="container">© <span id="year">2026</span> <span data-i18n="footer">Анастасия Мешкурова · репетитор английского языка</span></div>
 </footer>
 
-<script src="js/i18n.js?v=20261219c"></script>
-<script src="js/main.js?v=20261219c"></script>
+<script src="js/i18n.js?v=20261219d"></script>
+<script src="js/main.js?v=20261219d"></script>
 </body>
 </html>
