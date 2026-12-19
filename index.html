@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Montserrat:wght@400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261219n">
+  <link rel="stylesheet" href="css/style.css?v=20261219o">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
@@ -30,8 +30,8 @@
       <a href="#prices" data-i18n="nav.prices">Цены</a>
       <a href="#rules" data-i18n="nav.rules">Абонемент</a>
       <a href="#visit" data-i18n="nav.visit">Правила</a>
-      <a href="#faq" data-i18n="nav.faq">Вопросы</a>
       <a href="#contacts" data-i18n="nav.contacts">Контакты</a>
+      <a href="#faq" data-i18n="nav.faq">Вопросы</a>
     </nav>
     <div class="lang" role="group" aria-label="Язык сайта" data-i18n-aria="lang.aria">
       <button type="button" class="lang__btn" data-lang="uk" aria-pressed="true">UA</button>
@@ -354,6 +354,25 @@
     </div>
   </section>
 
+
+  <!-- ============ 10. КОНТАКТЫ ============ -->
+  <section class="section section--beige contacts" id="contacts">
+    <span class="scribble scribble--dark scribble--desk" style="bottom:4%;left:40%;--rot:-5deg" aria-hidden="true">See you in class!</span>
+    <span class="scribble scribble--dark scribble--desk" style="top:8%;right:4%;--rot:10deg" aria-hidden="true">Dream big</span>
+    <div class="container contacts__grid">
+      <div class="contacts__list reveal">
+        <h2 class="title" data-i18n="contacts.title">Связаться со мной</h2>
+        <a class="contact" href="https://t.me/anastasiia_meshkurova" target="_blank" rel="noopener">Telegram <span class="contact__arrow" aria-hidden="true"></span></a>
+        <a class="contact" href="https://www.instagram.com/anastasia_meshkurova/" target="_blank" rel="noopener">Instagram <span class="contact__arrow" aria-hidden="true"></span></a>
+        <a class="contact contact--addr" href="https://www.google.com/maps/search/?api=1&amp;query=%D0%9E%D0%B4%D0%B5%D1%81%D0%B0%2C+%D0%B2%D1%83%D0%BB.+%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%B0+%D0%93%D1%80%D1%83%D1%88%D0%B5%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C+30%D0%B3" target="_blank" rel="noopener"><span><span data-i18n="contacts.addr.h">Адрес для очных занятий</span><small data-i18n="contacts.addr">г.&nbsp;Одесса, ул.&nbsp;Михаила Грушевского,&nbsp;30г, 4&nbsp;дом, 4&nbsp;парадная, 1&nbsp;этаж, офис&nbsp;329</small></span><span class="contact__arrow" aria-hidden="true"></span></a>
+      </div>
+
+      <div class="contacts__photo reveal">
+        <div class="photo photo--cutout photo--tall"><img src="images/anastasia.jpg" alt="Анастасия Мешкурова" width="720" height="960" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ 9. ЧАСТЫЕ ВОПРОСЫ ============ -->
   <section class="section section--beige faq" id="faq">
     <span class="scribble scribble--dark scribble--desk" style="top:12%;left:4%;--rot:-8deg" aria-hidden="true">Ask me anything</span>
@@ -386,31 +405,13 @@
     </div>
   </section>
 
-  <!-- ============ 10. КОНТАКТЫ ============ -->
-  <section class="section section--beige contacts" id="contacts">
-    <span class="scribble scribble--dark scribble--desk" style="bottom:8%;left:4%;--rot:-6deg" aria-hidden="true">See you in class!</span>
-    <span class="scribble scribble--dark scribble--desk" style="top:8%;right:4%;--rot:10deg" aria-hidden="true">Dream big</span>
-    <div class="container contacts__grid">
-      <div class="contacts__list reveal">
-        <h2 class="title" data-i18n="contacts.title">Связаться со мной</h2>
-        <a class="contact" href="https://t.me/anastasiia_meshkurova" target="_blank" rel="noopener">Telegram <span class="contact__arrow" aria-hidden="true"></span></a>
-        <a class="contact" href="https://www.instagram.com/anastasia_meshkurova/" target="_blank" rel="noopener">Instagram <span class="contact__arrow" aria-hidden="true"></span></a>
-        <a class="contact contact--addr" href="https://www.google.com/maps/search/?api=1&amp;query=%D0%9E%D0%B4%D0%B5%D1%81%D0%B0%2C+%D0%B2%D1%83%D0%BB.+%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%B0+%D0%93%D1%80%D1%83%D1%88%D0%B5%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE%2C+30%D0%B3" target="_blank" rel="noopener"><span><span data-i18n="contacts.addr.h">Адрес для очных занятий</span><small data-i18n="contacts.addr">г.&nbsp;Одесса, ул.&nbsp;Михаила Грушевского,&nbsp;30г, 4&nbsp;дом, 4&nbsp;парадная, 1&nbsp;этаж, офис&nbsp;329</small></span><span class="contact__arrow" aria-hidden="true"></span></a>
-      </div>
-
-      <div class="contacts__photo reveal">
-        <div class="photo photo--cutout photo--tall"><img src="images/anastasia.jpg" alt="Анастасия Мешкурова" width="720" height="960" loading="lazy"></div>
-      </div>
-    </div>
-  </section>
-
 </main>
 
 <footer class="footer">
   <div class="container">© <span id="year">2026</span> <span data-i18n="footer">Анастасия Мешкурова · репетитор английского языка</span></div>
 </footer>
 
-<script src="js/i18n.js?v=20261219n"></script>
-<script src="js/main.js?v=20261219n"></script>
+<script src="js/i18n.js?v=20261219o"></script>
+<script src="js/main.js?v=20261219o"></script>
 </body>
 </html>

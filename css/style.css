@@ -435,7 +435,7 @@ p { margin: 0 0 .8em; }
 /* =========================================================
    8. FAQ
    ========================================================= */
-.faq { padding-top: 90px; padding-bottom: 20px; }
+.faq { padding-top: 40px; padding-bottom: 80px; }
 .faq__list details { border-bottom: 1.5px dashed rgba(29, 27, 26, .45); }
 .faq__list summary {
   list-style: none;
@@ -455,7 +455,7 @@ p { margin: 0 0 .8em; }
 /* =========================================================
    9. Контакты
    ========================================================= */
-.contacts { padding-top: 40px; padding-bottom: 80px; }
+.contacts { padding-top: 90px; padding-bottom: 40px; }
 .contacts__grid { display: grid; gap: 56px; align-items: center; }
 .contacts__list { max-width: 460px; width: 100%; margin: 0 auto; }
 .contact {
