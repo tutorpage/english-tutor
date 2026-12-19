@@ -51,7 +51,7 @@ p { margin: 0 0 .8em; }
 /* =========================================================
    Секции и «рваные» края
    ========================================================= */
-.section { position: relative; padding: 72px 0; }
+.section { position: relative; padding: 72px 0; overflow-x: clip; }
 
 .section--red   { background: var(--red) var(--noise); color: var(--white); }
 .section--beige { background: var(--beige) var(--noise); }
