@@ -958,3 +958,9 @@ html:not(.js) .notebook__page .notebook__sub { background-size: 100% 100%; }
   .polaroid, .photo--cutout, .step, .card, .rule { transition: none; }
   .polaroid:hover, .photo--cutout:hover, .step:hover, .card:hover, .rule:hover { transform: none; }
 }
+/* Длинный заголовок в тетради может занять несколько строк — каждая на своей линейке, маркер по каждой строке */
+.notebook__page .hand-title,
+.notebook__page .notebook__sub {
+  display: inline; height: auto;
+  box-decoration-break: clone; -webkit-box-decoration-break: clone;
+}
