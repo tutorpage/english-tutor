@@ -252,10 +252,10 @@ p { margin: 0 0 .8em; }
 .tape::before {
   content: "";
   position: absolute;
-  top: -16px; left: 50%;
+  top: -16px; left: var(--tape-x, 50%);
   width: 70px; height: 32px;
   background: var(--tape) var(--noise);
-  transform: translateX(-50%) rotate(-6deg);
+  transform: translateX(-50%) rotate(var(--tape-rot, -6deg));
   box-shadow: 0 2px 4px rgba(0,0,0,.2);
   z-index: 2;
   clip-path: polygon(3% 0, 97% 4%, 100% 30%, 96% 60%, 100% 100%, 2% 96%, 0 70%, 4% 40%);
