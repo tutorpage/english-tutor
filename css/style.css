@@ -674,3 +674,13 @@ p { margin: 0 0 .8em; }
 /* Контакты внутри блока «Как начать» */
 .start .contacts__grid { padding-top: 32px; }
 .start .contacts__photo .photo--cutout { box-shadow: 14px 14px 0 var(--red), var(--shadow); }
+
+/* Плавное покачивание рукописных слов на фоне */
+@keyframes scribble-float {
+  0%, 100% { translate: 0 0; }
+  50%      { translate: 0 -12px; }
+}
+.scribble { animation: scribble-float var(--fd, 6s) ease-in-out var(--fdel, 0s) infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .scribble { animation: none; }
+}
