@@ -365,7 +365,6 @@ p { margin: 0 0 .8em; }
 /* =========================================================
    5. Отзывы
    ========================================================= */
-.reviews { padding-top: 20px; padding-bottom: 110px; }
 .bracket-title {
   position: relative;
   max-width: 340px;
@@ -378,7 +377,6 @@ p { margin: 0 0 .8em; }
 .bracket-title .title { margin: 0; }
 .bracket-title__quote { position: absolute; left: 14px; top: -6px; font-family: var(--f-hand); font-size: 54px; line-height: 1; opacity: .85; }
 
-.reviews__grid { display: grid; gap: 22px; }
 .chat {
   margin: 0;
   background: var(--white);
@@ -495,7 +493,6 @@ p { margin: 0 0 .8em; }
    Планшет и ПК
    ========================================================= */
 @media (min-width: 720px) {
-  .reviews__grid { grid-template-columns: repeat(3, 1fr); }
   .chat:nth-child(2) { transform: translateY(24px); }
   .steps { grid-template-columns: repeat(2, 1fr); }
 }
