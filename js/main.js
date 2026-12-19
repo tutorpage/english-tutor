@@ -25,7 +25,7 @@ if ('IntersectionObserver' in window) {
     entries.forEach((entry) => {
       if (!entry.isIntersecting) return;
       let id = entry.target.id;
-      if (notebook && (id === 'about' || id === 'lessons')) id = notebook.dataset.page === '2' ? 'lessons' : 'about';
+      if (notebook && !spreadMq.matches && (id === 'about' || id === 'lessons')) id = notebook.dataset.page === '2' ? 'lessons' : 'about';
       highlightNav(id);
     });
   }, { rootMargin: '-45% 0px -50% 0px' });
@@ -47,10 +47,12 @@ function highlightNav(id) {
 
 // Тетрадь: две страницы, «Обо мне» и «Опыт и подход»
 const notebook = document.querySelector('.notebook[data-page]');
+// На широких экранах тетрадь открыта разворотом — обе страницы видны, листать не нужно
+const spreadMq = window.matchMedia('(min-width: 1000px)');
 function setNotebookPage(n, quiet) {
   if (!notebook) return;
   notebook.dataset.page = String(n);
-  notebook.querySelectorAll('.notebook__page').forEach((p, i) => { p.inert = (i + 1) !== n; });
+  notebook.querySelectorAll('.notebook__page').forEach((p, i) => { p.inert = !spreadMq.matches && (i + 1) !== n; });
   const cur = notebook.querySelector('.notebook__cur');
   if (cur) cur.textContent = n;
   if (!quiet) highlightNav(n === 2 ? 'lessons' : 'about');
@@ -67,6 +69,7 @@ if (notebook) {
 if (notebook) {
   let lastAuto = null;
   const update = () => {
+    if (spreadMq.matches) return;                    // разворот: листать не нужно
     const r = notebook.getBoundingClientRect();
     const vh = window.innerHeight;
     if (r.bottom < 0 || r.top > vh) return;          // тетрадь не на экране
@@ -78,6 +81,7 @@ if (notebook) {
   };
   window.addEventListener('scroll', update, { passive: true });
   window.addEventListener('resize', update);
+  spreadMq.addEventListener('change', () => setNotebookPage(+notebook.dataset.page, true));
   update();
 }
 
