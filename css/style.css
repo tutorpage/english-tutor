@@ -964,3 +964,6 @@ html:not(.js) .notebook__page .notebook__sub { background-size: 100% 100%; }
   display: inline; height: auto;
   box-decoration-break: clone; -webkit-box-decoration-break: clone;
 }
+
+/* Кнопка записи под ценами — чуть крупнее */
+.btn--filled { padding: 17px 44px; font-size: 17px; }
