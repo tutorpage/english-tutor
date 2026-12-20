@@ -979,3 +979,4 @@ html:not(.js) .notebook__page .notebook__sub { background-size: 100% 100%; }
 
 /* Двухрядная шапка выше — больше отступ при переходе по ссылкам, чтобы не срезала заголовки */
 @media (max-width: 1199px) { html { scroll-padding-top: 108px; } }
+.contact__icon--tg { padding: 0; fill: var(--white); stroke: none; }
