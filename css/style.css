@@ -967,3 +967,15 @@ html:not(.js) .notebook__page .notebook__sub { background-size: 100% 100%; }
 
 /* Кнопка записи под ценами — чуть крупнее */
 .btn--filled { padding: 17px 44px; font-size: 17px; }
+
+/* Иконки у ссылок в контактах */
+.contact { justify-content: flex-start; gap: 14px; }
+.contact__arrow { margin-left: auto; }
+.contact__icon {
+  flex-shrink: 0; width: 40px; height: 40px; padding: 9px;
+  border-radius: 50%; background: var(--red);
+  fill: none; stroke: var(--white); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;
+}
+
+/* Двухрядная шапка выше — больше отступ при переходе по ссылкам, чтобы не срезала заголовки */
+@media (max-width: 1199px) { html { scroll-padding-top: 108px; } }
