@@ -1005,21 +1005,7 @@ html:not(.js) .notebook__page .notebook__sub { background-size: 100% 100%; }
   transform: rotate(-2deg);
   position: relative; z-index: 1;
   filter: contrast(1.08) saturate(1.12) drop-shadow(0 2px 1px rgba(29, 27, 26, .35)) drop-shadow(0 22px 26px rgba(29, 27, 26, .32));
-  -webkit-mask-image: linear-gradient(to bottom, #000 66%, transparent 97%), linear-gradient(to right, transparent 0, #000 10%);
-  -webkit-mask-composite: source-in;
-  mask-image: linear-gradient(to bottom, #000 66%, transparent 97%), linear-gradient(to right, transparent 0, #000 10%);
-  mask-composite: intersect;
   transition: transform .35s cubic-bezier(.3, .7, .3, 1);
 }
 .laptop-cut:hover { transform: rotate(-.5deg) scale(1.02); }
 @media (prefers-reduced-motion: reduce) { .laptop-cut { transition: none; } .laptop-cut:hover { transform: rotate(-2deg); } }
-/* розовая «бумажная» подложка за ноутбуком */
-.contacts__photo:has(.laptop-cut) { position: relative; isolation: isolate; }
-.contacts__photo:has(.laptop-cut)::before {
-  content: ""; position: absolute; z-index: 0;
-  left: 8%; right: -4%; top: -6%; bottom: 36%;
-  background: var(--red);
-  border-radius: 46% 54% 42% 58% / 52% 44% 56% 48%;
-  transform: rotate(4deg);
-  box-shadow: 10px 12px 0 rgba(163, 42, 89, .35);
-}
