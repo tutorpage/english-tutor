@@ -997,3 +997,18 @@ html:not(.js) .notebook__page .notebook__sub { background-size: 100% 100%; }
 .diploma:hover { z-index: 2; }
 .diploma:focus-visible { outline: 2px dashed var(--red); outline-offset: 4px; }
 @media (min-width: 1000px) { .notebook__diplomas { height: 252px; } }
+
+/* Вырезанный ноутбук (прозрачный фон) в блоке контактов */
+.contacts__photo:has(.laptop-cut) { width: min(92%, 460px); }
+.laptop-cut {
+  display: block; width: 100%; height: auto;
+  transform: rotate(-2deg);
+  filter: drop-shadow(0 14px 18px rgba(29, 27, 26, .22));
+  -webkit-mask-image: linear-gradient(to bottom, #000 66%, transparent 97%), linear-gradient(to right, transparent 0, #000 10%);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to bottom, #000 66%, transparent 97%), linear-gradient(to right, transparent 0, #000 10%);
+  mask-composite: intersect;
+  transition: transform .35s cubic-bezier(.3, .7, .3, 1);
+}
+.laptop-cut:hover { transform: rotate(-.5deg) scale(1.02); }
+@media (prefers-reduced-motion: reduce) { .laptop-cut { transition: none; } .laptop-cut:hover { transform: rotate(-2deg); } }
