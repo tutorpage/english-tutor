@@ -672,7 +672,7 @@ p { margin: 0 0 .8em; }
 }
 
 /* Контакты внутри блока «Как начать» */
-.start .contacts__grid { padding-top: 32px; }
+
 .start .contacts__photo .photo--cutout { box-shadow: 14px 14px 0 var(--red), var(--shadow); }
 
 /* Плавное покачивание рукописных слов на фоне */
