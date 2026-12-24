@@ -153,3 +153,40 @@ if (year) year.textContent = new Date().getFullYear();
     }
   });
 })();
+
+/* Дипломы открываются поверх страницы, а не отдельной ссылкой */
+(function () {
+  const links = document.querySelectorAll('a.diploma');
+  if (!links.length) return;
+  const box = document.createElement('div');
+  box.className = 'lightbox';
+  box.setAttribute('role', 'dialog');
+  box.setAttribute('aria-modal', 'true');
+  box.hidden = true;
+  box.innerHTML = '<button class="lightbox__close" type="button" aria-label="Закрыть">×</button><img class="lightbox__img" alt="">';
+  document.body.appendChild(box);
+  const img = box.querySelector('.lightbox__img');
+  const closeBtn = box.querySelector('.lightbox__close');
+  let last = null;
+
+  function open(link) {
+    last = link;
+    const small = link.querySelector('img');
+    img.src = link.getAttribute('href');
+    img.alt = small ? small.alt : '';
+    box.hidden = false;
+    requestAnimationFrame(() => box.classList.add('is-open'));
+    document.documentElement.style.overflow = 'hidden';
+    closeBtn.focus();
+  }
+  function close() {
+    box.classList.remove('is-open');
+    box.hidden = true;
+    img.removeAttribute('src');
+    document.documentElement.style.overflow = '';
+    if (last) last.focus();
+  }
+  links.forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); open(a); }));
+  box.addEventListener('click', close);
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !box.hidden) close(); });
+})();
