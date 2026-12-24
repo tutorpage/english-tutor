@@ -17,6 +17,8 @@ const I18N_UK = {
   'lang.aria': 'Мова сайту',
   'cta.short': 'Записатися',
   'cta.lesson': 'записатися на урок',
+  'cta.tg': 'Записатися в Telegram',
+  'cta.ig': 'Записатися в Instagram',
   'cta.subs': 'обрати абонемент',
 
   // Главный экран
