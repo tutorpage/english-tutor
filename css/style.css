@@ -1030,3 +1030,41 @@ html:not(.js) .notebook__page .notebook__sub { background-size: 100% 100%; }
 .btn__ico { width: 24px; height: 24px; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .btn__ico--fill { fill: currentColor; stroke: none; transform: scale(1.25); }
 @media (max-width: 520px) { .cta-pair .btn { width: 100%; max-width: 340px; justify-content: center; padding: 17px 18px; font-size: 16px; white-space: nowrap; } }
+
+/* =========================================================
+   Нежно-розовая палитра (поверх основной)
+   ========================================================= */
+:root {
+  --pink: #f7cfdb;       /* нежно-розовые поверхности */
+  --pink-2: #efb6c8;     /* чуть глубже: градиенты, наведение */
+  --red: #cf6b90;        /* акцентный текст: заголовки, цены */
+  --red-dark: #b2557a;
+}
+/* Шапка */
+.topbar { background: rgba(247, 207, 219, .96); color: var(--ink); box-shadow: 0 2px 10px rgba(0,0,0,.12); }
+.lang, .lang__btn + .lang__btn { border-color: rgba(29, 27, 26, .35); }
+.lang__btn { color: var(--ink); }
+.lang__btn:hover { background: rgba(255, 255, 255, .45); }
+.lang__btn[aria-pressed="true"] { background: var(--ink); color: var(--pink); }
+.lang__btn:focus-visible { outline-color: var(--ink); }
+/* Первый экран */
+.section--red { background: var(--pink) var(--noise); color: var(--ink); }
+.section--red .title--light, .title--light { color: var(--ink); }
+.section--red .scribble { color: var(--red-dark); opacity: .3; }
+.hero__subtitle { border-left-color: var(--red) !important; }
+.hero__stats li + li { border-left-color: rgba(29, 27, 26, .3); }
+.section--red .photo--cutout { box-shadow: 14px 14px 0 var(--pink-2), var(--shadow); }
+/* Кнопки */
+.btn--filled { background: var(--pink); color: var(--ink); }
+.btn--filled:hover { background: var(--pink-2); }
+.btn--outline:hover { background: var(--pink-2); color: var(--ink); }
+.hero__cta .btn:hover { color: var(--ink); }
+/* Шапки карточек цен */
+.polaroid__screen { background: radial-gradient(ellipse at 25% 15%, rgba(255,255,255,.35), transparent 60%), var(--noise), linear-gradient(150deg, var(--pink), var(--pink-2)); color: var(--ink); }
+/* Кружки с иконками и номерами */
+.rule__num { background: var(--pink); color: var(--ink); }
+.where__item svg, .contact__icon { background: var(--pink) !important; stroke: var(--red-dark) !important; }
+.contact__icon--tg { fill: var(--red-dark) !important; stroke: none !important; }
+.contacts__photo:has(.laptop-cut)::before { background: var(--pink); box-shadow: 10px 12px 0 rgba(207, 107, 144, .25); }
+/* Подвал */
+.footer { background: var(--pink-2); color: rgba(29, 27, 26, .75); }
