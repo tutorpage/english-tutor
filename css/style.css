@@ -980,3 +980,20 @@ html:not(.js) .notebook__page .notebook__sub { background-size: 100% 100%; }
 /* Двухрядная шапка выше — больше отступ при переходе по ссылкам, чтобы не срезала заголовки */
 @media (max-width: 1199px) { html { scroll-padding-top: 108px; } }
 .contact__icon--tg { padding: 0; fill: var(--white); stroke: none; }
+
+/* Дипломы в тетради: два полароида внахлёст, по нажатию — полный размер */
+.notebook__diplomas { position: relative; height: 230px; margin-top: 28px; }
+.diploma {
+  position: absolute; width: 62%; max-width: 300px;
+  padding: 8px 8px 0; text-decoration: none; color: var(--ink-soft);
+}
+.diploma img { width: 100%; height: auto; }
+.diploma--back  { left: 0;  top: 0; }
+.diploma--front { right: 0; top: 48px; z-index: 1; }
+.diploma__cap {
+  display: block; text-align: center;
+  font-family: var(--f-hand); font-size: 19px; line-height: 30px;
+}
+.diploma:hover { z-index: 2; }
+.diploma:focus-visible { outline: 2px dashed var(--red); outline-offset: 4px; }
+@media (min-width: 1000px) { .notebook__diplomas { height: 252px; } }

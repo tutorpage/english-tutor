@@ -36,6 +36,9 @@ const I18N_UK = {
   'nb.next': 'гортай',
   'nb.prev': 'назад',
 
+  'dip.master': 'Диплом магістра',
+  'dip.bachelor': 'Диплом бакалавра',
+
   'stat.years': 'років досвіду',
   'stat.formats': 'формати<br>занять',
   'stat.sub': 'занять<br>в абонементі',
