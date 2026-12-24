@@ -63,6 +63,7 @@ const I18N_UK = {
   'price.subTitle': 'Абонемент',
   'price.subMeta': '8 занять на місяць · 2 рази на тиждень',
   'price.perLesson': 'за заняття',
+  'price.subWord': 'абонемент',
   'price.perPerson': 'ціна з людини',
 
   'p1.title': 'Індивідуальні заняття',
