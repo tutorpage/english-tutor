@@ -999,7 +999,7 @@ html:not(.js) .notebook__page .notebook__sub { background-size: 100% 100%; }
 @media (min-width: 1000px) { .notebook__diplomas { height: 252px; } }
 
 /* Вырезанный ноутбук (прозрачный фон) в блоке контактов */
-.contacts__photo:has(.laptop-cut) { width: min(100%, 540px); }
+.contacts__photo:has(.laptop-cut) { width: min(92%, 460px); }
 .laptop-cut {
   display: block; width: 100%; height: auto;
   transform: rotate(-2deg);
