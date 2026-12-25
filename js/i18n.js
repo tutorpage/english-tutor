@@ -42,7 +42,7 @@ const I18N_UK = {
   'dip.bachelor': 'Диплом бакалавра',
 
   'stat.years': 'років досвіду',
-  'stat.formats': 'студентів',
+  'stat.formats': 'учнів',
   'stat.sub': 'успішно складених<br>іспитів',
 
   // Досвід та підхід
